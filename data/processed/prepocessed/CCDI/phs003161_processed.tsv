@@ -1,0 +1,735 @@
+Sample ID	Sex at Birth	Race	Diagnosis	Diagnosis Anatomic Site	Participant:Diagnosis Category	Age at Diagnosis (days)	Sample Anatomic Site	Age at Sample Collection (days)	Sample Tumor Status	Sample Tumor Classification	Sample Diagnosis	Sample:Diagnosis Category
+6891-FD-0190	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6214	C41.9 : Bone, NOS	6576	Tumor	Primary		
+6891-FD-0190_FP	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6214	C41.9 : Bone, NOS	6576	Tumor	Primary		
+6891-FD-0191	Male	White	Alveolar rhabdomyosarcoma	C76.2 : Abdomen, NOS	Myomatous neoplasms	6830	C76.2 : Abdomen, NOS	7086	Tumor	Metastatic		
+6891-FD-0191_FP	Male	White	Alveolar rhabdomyosarcoma	C76.2 : Abdomen, NOS	Myomatous neoplasms	6830	C76.2 : Abdomen, NOS	7086	Tumor	Metastatic		
+6891-FD-0192	Female	White	Carcinoma, NOS	C77.0 : Lymph nodes of head, face and neck;C77.9 : Lymph node, NOS	Epithelial neoplasms, NOS	1124	C77.0 : Lymph nodes of head, face and neck	4417	Tumor	Metastatic		
+6891-FD-0192_FP	Female	White	Carcinoma, NOS	C77.0 : Lymph nodes of head, face and neck;C77.9 : Lymph node, NOS	Epithelial neoplasms, NOS	1124	C77.0 : Lymph nodes of head, face and neck	4417	Tumor	Metastatic		
+6891-FD-0193	Male	Black or African American;Hispanic or Latino	Hemangiosarcoma	C80 : UNKNOWN PRIMARY SITE	Blood vessel tumors	4774	C80 : UNKNOWN PRIMARY SITE	5178	Tumor	Metastatic		
+6891-FD-0193_FP	Male	Black or African American;Hispanic or Latino	Hemangiosarcoma	C80 : UNKNOWN PRIMARY SITE	Blood vessel tumors	4774	C80 : UNKNOWN PRIMARY SITE	5178	Tumor	Metastatic		
+6891-FD-0194	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	407	C74.9 : Adrenal gland, NOS	509	Tumor	Primary		
+6891-FD-0194_FP	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	407	C74.9 : Adrenal gland, NOS	509	Tumor	Primary		
+6891-FD-0195	Male	White	Hepatoblastoma, NOS	C22.0 : Liver;C34.9 : Lung, NOS	Complex mixed and stromal neoplasms	644	C22.0 : Liver	938	Tumor	Regional		
+6891-FD-0195_FP	Male	White	Hepatoblastoma, NOS	C22.0 : Liver;C34.9 : Lung, NOS	Complex mixed and stromal neoplasms	644	C22.0 : Liver	938	Tumor	Regional		
+6891-FD-0196	Male	White	Hepatoblastoma, NOS	C34.3 : Lower lobe, lung	Complex mixed and stromal neoplasms	669	C34.3 : Lower lobe, lung	1114	Tumor	Metastatic		
+6891-FD-0196_FP	Male	White	Hepatoblastoma, NOS	C34.3 : Lower lobe, lung	Complex mixed and stromal neoplasms	669	C34.3 : Lower lobe, lung	1114	Tumor	Metastatic		
+6891-FD-0197	Male	Asian	Retinoblastoma, NOS	C77.9 : Lymph node, NOS;C48.0 : Retroperitoneum	Neuroepitheliomatous neoplasms	268	C48.0 : Retroperitoneum	926	Tumor	Metastatic		
+6891-FD-0197_FP	Male	Asian	Retinoblastoma, NOS	C77.9 : Lymph node, NOS;C48.0 : Retroperitoneum	Neuroepitheliomatous neoplasms	268	C48.0 : Retroperitoneum	926	Tumor	Metastatic		
+6891-FD-0198	Male	Black or African American;Hispanic or Latino	Osteosarcoma, NOS	C41.0 : Bones of skull and face and associated joints	Osseous and chondromatous neoplasms	6923	C41.0 : Bones of skull and face and associated joints	6987	Tumor	Primary		
+6891-FD-0198_FP	Male	Black or African American;Hispanic or Latino	Osteosarcoma, NOS	C41.0 : Bones of skull and face and associated joints	Osseous and chondromatous neoplasms	6923	C41.0 : Bones of skull and face and associated joints	6987	Tumor	Primary		
+6891-FD-0199	Male	Asian	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4130	C34.9 : Lung, NOS	5099	Tumor	Metastatic		
+6891-FD-0199_FP	Male	Asian	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4130	C34.9 : Lung, NOS	5099	Tumor	Metastatic		
+6891-FD-0200	Female	White	Rhabdoid tumor, NOS	C76.2 : Abdomen, NOS	Complex mixed and stromal neoplasms	6024	C76.2 : Abdomen, NOS	6112	Tumor	Primary		
+6891-FD-0200_FP	Female	White	Rhabdoid tumor, NOS	C76.2 : Abdomen, NOS	Complex mixed and stromal neoplasms	6024	C76.2 : Abdomen, NOS	6112	Tumor	Primary		
+6891-FD-0201	Male	Hispanic or Latino;White	Diffuse large B-cell lymphoma, NOS	C77.0 : Lymph nodes of head, face and neck	Hodgkin and non-Hodgkin lymphomas	6426	C77.0 : Lymph nodes of head, face and neck	6804	Tumor	Metastatic		
+6891-FD-0201_FP	Male	Hispanic or Latino;White	Diffuse large B-cell lymphoma, NOS	C77.0 : Lymph nodes of head, face and neck	Hodgkin and non-Hodgkin lymphomas	6426	C77.0 : Lymph nodes of head, face and neck	6804	Tumor	Metastatic		
+6891-FD-0202	Female	White	Leiomyosarcoma, NOS	C34.3 : Lower lobe, lung	Myomatous neoplasms	7752	C34.3 : Lower lobe, lung	9373	Tumor	Metastatic		
+6891-FD-0202_FP	Female	White	Leiomyosarcoma, NOS	C34.3 : Lower lobe, lung	Myomatous neoplasms	7752	C34.3 : Lower lobe, lung	9373	Tumor	Metastatic		
+6891-FD-0203	Female	White	Embryonal rhabdomyosarcoma, NOS	C77.9 : Lymph node, NOS	Myomatous neoplasms	1836	C77.9 : Lymph node, NOS	1941	Tumor	Metastatic		
+6891-FD-0203_FP	Female	White	Embryonal rhabdomyosarcoma, NOS	C77.9 : Lymph node, NOS	Myomatous neoplasms	1836	C77.9 : Lymph node, NOS	1941	Tumor	Metastatic		
+6891-FD-0204	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4402	C34.9 : Lung, NOS	9968	Tumor	Metastatic		
+6891-FD-0204_FP	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4402	C34.9 : Lung, NOS	9968	Tumor	Metastatic		
+6891-FD-0205	Female	Asian	Fibroblastic osteosarcoma	C41 : BONES, JOINTS AND ARTICULAR CARTILAGE OF OTHER AND UNSPECIFIED SITES	Osseous and chondromatous neoplasms	3561	C41 : BONES, JOINTS AND ARTICULAR CARTILAGE OF OTHER AND UNSPECIFIED SITES	4586	Tumor	Metastatic		
+6891-FD-0205_FP	Female	Asian	Fibroblastic osteosarcoma	C41 : BONES, JOINTS AND ARTICULAR CARTILAGE OF OTHER AND UNSPECIFIED SITES	Osseous and chondromatous neoplasms	3561	C41 : BONES, JOINTS AND ARTICULAR CARTILAGE OF OTHER AND UNSPECIFIED SITES	4586	Tumor	Metastatic		
+6891-FD-0206	Female	White	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	2040	C71.1 : Frontal lobe	2458	Tumor	Metastatic		
+6891-FD-0206_FP	Female	White	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	2040	C71.1 : Frontal lobe	2458	Tumor	Metastatic		
+6891-FD-0207	Male	White	Nephroblastoma, NOS	C34.3 : Lower lobe, lung	Complex mixed and stromal neoplasms	2730	C34.3 : Lower lobe, lung	8359	Tumor	Metastatic		
+6891-FD-0207_FP	Male	White	Nephroblastoma, NOS	C34.3 : Lower lobe, lung	Complex mixed and stromal neoplasms	2730	C34.3 : Lower lobe, lung	8359	Tumor	Metastatic		
+6891-FD-0208	Female	White	Rhabdomyosarcoma, NOS	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Myomatous neoplasms	2562	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	3045	Tumor	Metastatic		
+6891-FD-0208_FP	Female	White	Rhabdomyosarcoma, NOS	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Myomatous neoplasms	2562	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	3045	Tumor	Metastatic		
+6891-FD-0209	Female	Unknown	Secretory carcinoma	C76.1 : Chest wall, NOS	Ductal and lobular neoplasms	3364	C76.1 : Chest wall, NOS	5614	Tumor	Regional		
+6891-FD-0209_FP	Female	Unknown	Secretory carcinoma	C76.1 : Chest wall, NOS	Ductal and lobular neoplasms	3364	C76.1 : Chest wall, NOS	5614	Tumor	Regional		
+6891-FD-0210	Male	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.4 : Upper limb, NOS	Nerve sheath tumors	5722	C76.4 : Upper limb, NOS	5722	Tumor	Primary		
+6891-FD-0210_FP	Male	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.4 : Upper limb, NOS	Nerve sheath tumors	5722	C76.4 : Upper limb, NOS	5722	Tumor	Primary		
+6891-FD-0211	Female	White	Embryonal rhabdomyosarcoma, NOS	C18.9 : Colon, NOS	Myomatous neoplasms	1751	C18.9 : Colon, NOS	1944	Tumor	Primary		
+6891-FD-0211_FP	Female	White	Embryonal rhabdomyosarcoma, NOS	C18.9 : Colon, NOS	Myomatous neoplasms	1751	C18.9 : Colon, NOS	1944	Tumor	Primary		
+6891-FD-0212	Female	Black or African American	Embryonal rhabdomyosarcoma, NOS	C52.9 : Vagina, NOS	Myomatous neoplasms	875	C52.9 : Vagina, NOS	1009	Tumor	Primary		
+6891-FD-0212_FP	Female	Black or African American	Embryonal rhabdomyosarcoma, NOS	C52.9 : Vagina, NOS	Myomatous neoplasms	875	C52.9 : Vagina, NOS	1009	Tumor	Primary		
+6891-FD-0213	Male	Unknown	Osteosarcoma, NOS	C76.5 : Lower limb, NOS	Osseous and chondromatous neoplasms	5920	C76.5 : Lower limb, NOS	5920	Tumor	Primary		
+6891-FD-0213_FP	Male	Unknown	Osteosarcoma, NOS	C76.5 : Lower limb, NOS	Osseous and chondromatous neoplasms	5920	C76.5 : Lower limb, NOS	5920	Tumor	Primary		
+6891-FD-0214	Female	White	Carcinoma, NOS	C77.0 : Lymph nodes of head, face and neck;C77.9 : Lymph node, NOS	Epithelial neoplasms, NOS	1124	C77.9 : Lymph node, NOS	4487	Tumor	Metastatic		
+6891-FD-0214_FP	Female	White	Carcinoma, NOS	C77.0 : Lymph nodes of head, face and neck;C77.9 : Lymph node, NOS	Epithelial neoplasms, NOS	1124	C77.9 : Lymph node, NOS	4487	Tumor	Metastatic		
+6891-FD-0215	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9402	C41.9 : Bone, NOS	9420	Tumor	Primary		
+6891-FD-0215_FP	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9402	C41.9 : Bone, NOS	9420	Tumor	Primary		
+6891-FD-0216	Male	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	6392	C34.9 : Lung, NOS	7125	Tumor	Metastatic		
+6891-FD-0216_FP	Male	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	6392	C34.9 : Lung, NOS	7125	Tumor	Metastatic		
+6891-FD-0217	Male	Asian	Fibroblastic osteosarcoma	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	14062	C34.9 : Lung, NOS	15323	Tumor	Metastatic		
+6891-FD-0217_FP	Male	Asian	Fibroblastic osteosarcoma	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	14062	C34.9 : Lung, NOS	15323	Tumor	Metastatic		
+6891-FD-0218	Male	White	Nephroblastoma, NOS	C26.0 : Intestinal tract, NOS	Complex mixed and stromal neoplasms	1397	C26.0 : Intestinal tract, NOS	2541	Tumor	Metastatic		
+6891-FD-0218_FP	Male	White	Nephroblastoma, NOS	C26.0 : Intestinal tract, NOS	Complex mixed and stromal neoplasms	1397	C26.0 : Intestinal tract, NOS	2541	Tumor	Metastatic		
+6891-FD-0219	Male	White	Desmoplastic small round cell tumor	C15.9 : Esophagus, NOS;C20.9 : Rectum, NOS	Soft tissue tumors and sarcomas, NOS	6656	C20.9 : Rectum, NOS	6819	Tumor	Metastatic		
+6891-FD-0219_FP	Male	White	Desmoplastic small round cell tumor	C15.9 : Esophagus, NOS;C20.9 : Rectum, NOS	Soft tissue tumors and sarcomas, NOS	6656	C20.9 : Rectum, NOS	6819	Tumor	Metastatic		
+6891-FD-0220	Male	White	Desmoplastic small round cell tumor	C22.0 : Liver	Soft tissue tumors and sarcomas, NOS	4814	C22.0 : Liver	5759	Tumor	Metastatic		
+6891-FD-0220_FP	Male	White	Desmoplastic small round cell tumor	C22.0 : Liver	Soft tissue tumors and sarcomas, NOS	4814	C22.0 : Liver	5759	Tumor	Metastatic		
+6891-FD-0221	Female	White	Embryonal rhabdomyosarcoma, NOS	C11.9 : Nasopharynx, NOS	Myomatous neoplasms	1778	C11.9 : Nasopharynx, NOS	2527	Tumor	Regional		
+6891-FD-0221_FP	Female	White	Embryonal rhabdomyosarcoma, NOS	C11.9 : Nasopharynx, NOS	Myomatous neoplasms	1778	C11.9 : Nasopharynx, NOS	2527	Tumor	Regional		
+6891-FD-0222	Female	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.1 : Chest wall, NOS	Nerve sheath tumors	2581	C76.1 : Chest wall, NOS	2610	Tumor	Primary		
+6891-FD-0222_FP	Female	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.1 : Chest wall, NOS	Nerve sheath tumors	2581	C76.1 : Chest wall, NOS	2610	Tumor	Primary		
+6891-FD-0223	Male	White	Ewing sarcoma	C80 : UNKNOWN PRIMARY SITE	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7541	C80 : UNKNOWN PRIMARY SITE	9218	Tumor	Metastatic		
+6891-FD-0223_FP	Male	White	Ewing sarcoma	C80 : UNKNOWN PRIMARY SITE	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7541	C80 : UNKNOWN PRIMARY SITE	9218	Tumor	Metastatic		
+6891-FD-0224	Female	White	Neuroblastoma, NOS	C15.9 : Esophagus, NOS	Neuroepitheliomatous neoplasms	1035	C15.9 : Esophagus, NOS	1565	Tumor	Metastatic		
+6891-FD-0224_FP	Female	White	Neuroblastoma, NOS	C15.9 : Esophagus, NOS	Neuroepitheliomatous neoplasms	1035	C15.9 : Esophagus, NOS	1565	Tumor	Metastatic		
+6891-FD-0225	Male	White	Synovial sarcoma, NOS	C34.3 : Lower lobe, lung	Synovial-like neoplasms	10498	C34.3 : Lower lobe, lung	12389	Tumor	Metastatic		
+6891-FD-0225_FP	Male	White	Synovial sarcoma, NOS	C34.3 : Lower lobe, lung	Synovial-like neoplasms	10498	C34.3 : Lower lobe, lung	12389	Tumor	Metastatic		
+6891-FD-0226	Male	White	Hepatoblastoma, NOS	C22.0 : Liver;C34.9 : Lung, NOS	Complex mixed and stromal neoplasms	644	C34.9 : Lung, NOS	1227	Tumor	Metastatic		
+6891-FD-0226_FP	Male	White	Hepatoblastoma, NOS	C22.0 : Liver;C34.9 : Lung, NOS	Complex mixed and stromal neoplasms	644	C34.9 : Lung, NOS	1227	Tumor	Metastatic		
+6891-FD-0227	Male	White	Neuroblastoma, NOS	C77.9 : Lymph node, NOS	Neuroepitheliomatous neoplasms	470	C77.9 : Lymph node, NOS	1351	Tumor	Metastatic		
+6891-FD-0227_FP	Male	White	Neuroblastoma, NOS	C77.9 : Lymph node, NOS	Neuroepitheliomatous neoplasms	470	C77.9 : Lymph node, NOS	1351	Tumor	Metastatic		
+6891-FD-0228	Male	White	Neuroblastoma, NOS	C40.9 : Bone of limb, NOS	Neuroepitheliomatous neoplasms	1188	C40.9 : Bone of limb, NOS	2680	Tumor	Metastatic		
+6891-FD-0228_FP	Male	White	Neuroblastoma, NOS	C40.9 : Bone of limb, NOS	Neuroepitheliomatous neoplasms	1188	C40.9 : Bone of limb, NOS	2680	Tumor	Metastatic		
+6891-FD-0229	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	858	C74.9 : Adrenal gland, NOS	983	Tumor	Primary		
+6891-FD-0229_FP	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	858	C74.9 : Adrenal gland, NOS	983	Tumor	Primary		
+6891-FD-0230	Female	White	Ewing sarcoma	C41.9 : Bone, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	8985	C41.9 : Bone, NOS	9128	Tumor	Primary		
+6891-FD-0230_FP	Female	White	Ewing sarcoma	C41.9 : Bone, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	8985	C41.9 : Bone, NOS	9128	Tumor	Primary		
+6891-FD-0231	Male	White	Undifferentiated sarcoma	C76.5 : Lower limb, NOS	Soft tissue tumors and sarcomas, NOS	6066	C76.5 : Lower limb, NOS	6087	Tumor	Primary		
+6891-FD-0231_FP	Male	White	Undifferentiated sarcoma	C76.5 : Lower limb, NOS	Soft tissue tumors and sarcomas, NOS	6066	C76.5 : Lower limb, NOS	6087	Tumor	Primary		
+6891-FD-0233	Male	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C38.2 : Posterior mediastinum	Myomatous neoplasms	1816	C38.2 : Posterior mediastinum	3424	Tumor	Metastatic		
+6891-FD-0233_FP	Male	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C38.2 : Posterior mediastinum	Myomatous neoplasms	1816	C38.2 : Posterior mediastinum	3424	Tumor	Metastatic		
+6891-FD-0234	Male	Hispanic or Latino;White	Osteosarcoma, NOS	C34.1 : Upper lobe, lung	Osseous and chondromatous neoplasms	6587	C34.1 : Upper lobe, lung	7104	Tumor	Metastatic		
+6891-FD-0234_FP	Male	Hispanic or Latino;White	Osteosarcoma, NOS	C34.1 : Upper lobe, lung	Osseous and chondromatous neoplasms	6587	C34.1 : Upper lobe, lung	7104	Tumor	Metastatic		
+6891-FD-0235	Male	White	Osteosarcoma, NOS	C76.3 : Pelvis, NOS	Osseous and chondromatous neoplasms	5710	C76.3 : Pelvis, NOS	5772	Tumor	Primary		
+6891-FD-0236	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4073	C41.9 : Bone, NOS	4073	Tumor	Primary		
+6891-FD-0236_FP	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4073	C41.9 : Bone, NOS	4073	Tumor	Primary		
+6891-FD-0237	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9402	C41.9 : Bone, NOS	9544	Tumor	Primary		
+6891-FD-0237_FP	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9402	C41.9 : Bone, NOS	9544	Tumor	Primary		
+6891-FD-0238	Male	White	Diffuse midline glioma, H3 K27M-mutant	C71.9 : Brain, NOS	Gliomas	2503	C71.9 : Brain, NOS	3357	Tumor	Primary		
+6891-FD-0238_FP	Male	White	Diffuse midline glioma, H3 K27M-mutant	C71.9 : Brain, NOS	Gliomas	2503	C71.9 : Brain, NOS	3357	Tumor	Primary		
+6891-FD-0239	Male	White	Neuroblastoma, NOS	C41.0 : Bones of skull and face and associated joints	Neuroepitheliomatous neoplasms	3363	C41.0 : Bones of skull and face and associated joints	4560	Tumor	Metastatic		
+6891-FD-0239_FP	Male	White	Neuroblastoma, NOS	C41.0 : Bones of skull and face and associated joints	Neuroepitheliomatous neoplasms	3363	C41.0 : Bones of skull and face and associated joints	4560	Tumor	Metastatic		
+6891-FD-0240	Female	White	Alveolar rhabdomyosarcoma	C56.9 : Ovary	Myomatous neoplasms	3689	C56.9 : Ovary	4570	Tumor	Metastatic		
+6891-FD-0240_FP	Female	White	Alveolar rhabdomyosarcoma	C56.9 : Ovary	Myomatous neoplasms	3689	C56.9 : Ovary	4570	Tumor	Metastatic		
+6891-FD-0241	Male	Hispanic or Latino;White	Neoplasm, malignant	C22.0 : Liver	Neoplasms, NOS	6624	C22.0 : Liver	7197	Tumor	Metastatic		
+6891-FD-0241_FP	Male	Hispanic or Latino;White	Neoplasm, malignant	C22.0 : Liver	Neoplasms, NOS	6624	C22.0 : Liver	7197	Tumor	Metastatic		
+6891-FD-0242	Male	White	Ewing sarcoma	C71.4 : Occipital lobe	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7195	C71.4 : Occipital lobe	11750	Tumor	Metastatic		
+6891-FD-0242_FP	Male	White	Ewing sarcoma	C71.4 : Occipital lobe	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7195	C71.4 : Occipital lobe	11750	Tumor	Metastatic		
+6891-FD-0243	Male	Asian	Retinoblastoma, NOS	C77.9 : Lymph node, NOS;C48.0 : Retroperitoneum	Neuroepitheliomatous neoplasms	268	C77.9 : Lymph node, NOS	1216	Tumor	Metastatic		
+6891-FD-0243_FP	Male	Asian	Retinoblastoma, NOS	C77.9 : Lymph node, NOS;C48.0 : Retroperitoneum	Neuroepitheliomatous neoplasms	268	C77.9 : Lymph node, NOS	1216	Tumor	Metastatic		
+6891-FD-0244	Male	Black or African American	CIC-rearranged sarcoma	C80 : UNKNOWN PRIMARY SITE	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	93	C80 : UNKNOWN PRIMARY SITE	294	Tumor	Metastatic		
+6891-FD-0244_FP	Male	Black or African American	CIC-rearranged sarcoma	C80 : UNKNOWN PRIMARY SITE	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	93	C80 : UNKNOWN PRIMARY SITE	294	Tumor	Metastatic		
+6891-FD-0245	Male	White	Desmoplastic small round cell tumor	C22.0 : Liver	Soft tissue tumors and sarcomas, NOS	5922	C22.0 : Liver	6067	Tumor	Primary		
+6891-FD-0245_FP	Male	White	Desmoplastic small round cell tumor	C22.0 : Liver	Soft tissue tumors and sarcomas, NOS	5922	C22.0 : Liver	6067	Tumor	Primary		
+6891-FD-0246	Female	White	Undifferentiated sarcoma	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	3874	C76.3 : Pelvis, NOS	4638	Tumor	Regional		
+6891-FD-0246_FP	Female	White	Undifferentiated sarcoma	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	3874	C76.3 : Pelvis, NOS	4638	Tumor	Regional		
+6891-FD-0247	Male	White	Mesenchymal chondrosarcoma	C41.2 : Vertebral column	Chondro-osseous tumors;CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Osseous and chondromatous neoplasms	9062	C41.2 : Vertebral column	10600	Tumor	Metastatic		
+6891-FD-0247_FP	Male	White	Mesenchymal chondrosarcoma	C41.2 : Vertebral column	Chondro-osseous tumors;CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Osseous and chondromatous neoplasms	9062	C41.2 : Vertebral column	10600	Tumor	Metastatic		
+6891-FD-0248	Female	Unknown;White	Chondroblastic osteosarcoma	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4201	C34.9 : Lung, NOS	5093	Tumor	Metastatic		
+6891-FD-0248_FP	Female	Unknown;White	Chondroblastic osteosarcoma	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4201	C34.9 : Lung, NOS	5093	Tumor	Metastatic		
+6891-FD-0249	Female	White	Rhabdomyosarcoma, NOS	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	Myomatous neoplasms	16351	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	16374	Tumor	Primary		
+6891-FD-0249_FP	Female	White	Rhabdomyosarcoma, NOS	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	Myomatous neoplasms	16351	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	16374	Tumor	Primary		
+6891-FD-0250_FP	Female	White	Malignant peripheral nerve sheath tumor, NOS	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	Nerve sheath tumors	10036	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	10773	Tumor	Metastatic		
+6891-FD-0251	Male	Hispanic or Latino;White	Ewing sarcoma	C71.2 : Temporal lobe	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	12696	C71.2 : Temporal lobe	13280	Tumor	Metastatic		
+6891-FD-0251_FP	Male	Hispanic or Latino;White	Ewing sarcoma	C71.2 : Temporal lobe	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	12696	C71.2 : Temporal lobe	13280	Tumor	Metastatic		
+6891-FD-0252	Female	White	Osteosarcoma, NOS	C04.8 : Overlapping lesion of floor of mouth	Osseous and chondromatous neoplasms	8198	C04.8 : Overlapping lesion of floor of mouth	8272	Tumor	Primary		
+6891-FD-0252_FP	Female	White	Osteosarcoma, NOS	C04.8 : Overlapping lesion of floor of mouth	Osseous and chondromatous neoplasms	8198	C04.8 : Overlapping lesion of floor of mouth	8272	Tumor	Primary		
+6891-FD-0253	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5732	C41.9 : Bone, NOS	5833	Tumor	Primary		
+6891-FD-0253_FP	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5732	C41.9 : Bone, NOS	5833	Tumor	Primary		
+6891-FD-0254	Male	White	Rhabdoid tumor, NOS	C80 : UNKNOWN PRIMARY SITE	Complex mixed and stromal neoplasms	361	C80 : UNKNOWN PRIMARY SITE	361	Tumor	Metastatic		
+6891-FD-0254_FP	Male	White	Rhabdoid tumor, NOS	C80 : UNKNOWN PRIMARY SITE	Complex mixed and stromal neoplasms	361	C80 : UNKNOWN PRIMARY SITE	361	Tumor	Metastatic		
+6891-FD-0255	Male	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.5 : Lower limb, NOS	Nerve sheath tumors	10041	C76.5 : Lower limb, NOS	10057	Tumor	Primary		
+6891-FD-0255_FP	Male	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.5 : Lower limb, NOS	Nerve sheath tumors	10041	C76.5 : Lower limb, NOS	10057	Tumor	Primary		
+6891-FD-0256	Male	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C76.5 : Lower limb, NOS	Myomatous neoplasms	2462	C76.5 : Lower limb, NOS	2700	Tumor	Metastatic		
+6891-FD-0256_FP	Male	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C76.5 : Lower limb, NOS	Myomatous neoplasms	2462	C76.5 : Lower limb, NOS	2700	Tumor	Metastatic		
+6891-FD-0257	Male	White	Chondroblastic osteosarcoma	C76.5 : Lower limb, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5828	C76.5 : Lower limb, NOS	5828	Tumor	Primary		
+6891-FD-0257_FP	Male	White	Chondroblastic osteosarcoma	C76.5 : Lower limb, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5828	C76.5 : Lower limb, NOS	5828	Tumor	Primary		
+6891-FD-0258	Female	White	Alveolar rhabdomyosarcoma	C76.5 : Foot, NOS	Myomatous neoplasms	2952	C76.5 : Foot, NOS	4173	Tumor	Regional		
+6891-FD-0258_FP	Female	White	Alveolar rhabdomyosarcoma	C76.5 : Foot, NOS	Myomatous neoplasms	2952	C76.5 : Foot, NOS	4173	Tumor	Regional		
+6891-FD-0259	Male	Asian	Osteosarcoma, NOS	C34.3 : Lower lobe, lung	Osseous and chondromatous neoplasms	4184	C34.3 : Lower lobe, lung	4782	Tumor	Metastatic		
+6891-FD-0259_FP	Male	Asian	Osteosarcoma, NOS	C34.3 : Lower lobe, lung	Osseous and chondromatous neoplasms	4184	C34.3 : Lower lobe, lung	4782	Tumor	Metastatic		
+6891-FD-0260	Female	Asian	Ewing sarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	10291	C40.0 : Long bones of upper limb, scapula and associated joints	10388	Tumor	Primary		
+6891-FD-0260_FP	Female	Asian	Ewing sarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	10291	C40.0 : Long bones of upper limb, scapula and associated joints	10388	Tumor	Primary		
+6891-FD-0261	Male	White	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	817	C49.3 : Connective, subcutaneous and other soft tissues of thorax	2873	Tumor	Regional		
+6891-FD-0261_FP	Male	White	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	817	C49.3 : Connective, subcutaneous and other soft tissues of thorax	2873	Tumor	Regional		
+6891-FD-0262	Female	White	Alveolar rhabdomyosarcoma	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	Myomatous neoplasms	324	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	443	Tumor	Primary		
+6891-FD-0262_FP	Female	White	Alveolar rhabdomyosarcoma	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	Myomatous neoplasms	324	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	443	Tumor	Primary		
+6891-FD-0263	Male	Unknown	Desmoplastic small round cell tumor	C80 : UNKNOWN PRIMARY SITE	Soft tissue tumors and sarcomas, NOS	10654	C80 : UNKNOWN PRIMARY SITE	10799	Tumor	Primary		
+6891-FD-0263_FP	Male	Unknown	Desmoplastic small round cell tumor	C80 : UNKNOWN PRIMARY SITE	Soft tissue tumors and sarcomas, NOS	10654	C80 : UNKNOWN PRIMARY SITE	10799	Tumor	Primary		
+6891-FD-0264	Male	Hispanic or Latino;White	CNS embryonal tumor, NOS	C71.7 : Brain stem	Gliomas	6632	C71.7 : Brain stem	6632	Tumor	Primary		
+6891-FD-0264_FP	Male	Hispanic or Latino;White	CNS embryonal tumor, NOS	C71.7 : Brain stem	Gliomas	6632	C71.7 : Brain stem	6632	Tumor	Primary		
+6891-FD-0265	Male	Black or African American	Mature T-cell lymphoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Mature T- and NK-cell lymphomas	5019	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	5594	Tumor	Primary		
+6891-FD-0265_FP	Male	Black or African American	Mature T-cell lymphoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Mature T- and NK-cell lymphomas	5019	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	5594	Tumor	Primary		
+6891-FD-0266	Female	Black or African American	Teratoma with malignant transformation	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Not Reported	3736	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5207	Tumor	Regional		
+6891-FD-0266_FP	Female	Black or African American	Teratoma with malignant transformation	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Not Reported	3736	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5207	Tumor	Regional		
+6891-FD-0267_FP	Male	White	Solitary fibrous tumor, NOS	C76.3 : Pelvis, NOS	Fibromatous neoplasms	12606	C76.3 : Pelvis, NOS	14231	Tumor	Metastatic		
+6891-FD-0268	Male	White	Chondroblastic osteosarcoma	C76.5 : Lower limb, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5828	C41.9 : Bone, NOS	5916	Tumor	Primary		
+6891-FD-0268_FP	Male	White	Chondroblastic osteosarcoma	C76.5 : Lower limb, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5828	C41.9 : Bone, NOS	5916	Tumor	Primary		
+6891-FD-0269	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4823	C34.9 : Lung, NOS	5460	Tumor	Metastatic		
+6891-FD-0269_FP	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4823	C34.9 : Lung, NOS	5460	Tumor	Metastatic		
+6891-FD-0271_FP	Male	Hispanic or Latino;Unknown	Chondroblastic osteosarcoma	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4977	C34.9 : Lung, NOS	5485	Tumor	Metastatic		
+6891-FD-0272_FP	Female	White	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	1653	C64.9 : Kidney, NOS	1655	Tumor	Primary		
+6891-FD-0273_FP	Male	White	Embryonal rhabdomyosarcoma, NOS	C71.9 : Cranial fossa, NOS	Myomatous neoplasms	1909	C71.9 : Cranial fossa, NOS	2773	Tumor	Regional		
+6891-FD-0274_FP	Female	White	Undifferentiated sarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	Soft tissue tumors and sarcomas, NOS	7025	C40.0 : Long bones of upper limb, scapula and associated joints	7293	Tumor	Regional		
+6891-FD-0275_FP	Male	White	Neuroblastoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Neuroepitheliomatous neoplasms	531	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	1300	Tumor	Metastatic		
+6891-FD-0276	Female	White	Pleuropulmonary blastoma	C38.4 : Pleura, NOS	Complex mixed and stromal neoplasms	1097	C38.4 : Pleura, NOS	1572	Tumor	Metastatic		
+6891-FD-0276_FP	Female	White	Pleuropulmonary blastoma	C38.4 : Pleura, NOS	Complex mixed and stromal neoplasms	1097	C38.4 : Pleura, NOS	1572	Tumor	Metastatic		
+6891-FD-0277_FP	Female	White	Undifferentiated sarcoma	C71.3 : Parietal lobe	Soft tissue tumors and sarcomas, NOS	735	C71.3 : Parietal lobe	5956	Tumor	Metastatic		
+6891-FD-0278	Male	Black or African American	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	840	C71.1 : Frontal lobe	2464	Tumor	Metastatic		
+6891-FD-0278_FP	Male	Black or African American	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	840	C71.1 : Frontal lobe	2464	Tumor	Metastatic		
+6891-FD-0279_FP	Male	White	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	3458	C77.9 : Lymph node, NOS	3709	Tumor	Primary		
+6891-FD-0280_FP	Female	White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	6130	C34.9 : Lung, NOS	8194	Tumor	Metastatic		
+6891-FD-0281_FP	Male	White	Desmoplastic small round cell tumor	C15.9 : Esophagus, NOS;C20.9 : Rectum, NOS	Soft tissue tumors and sarcomas, NOS	6656	C15.9 : Esophagus, NOS	7399	Tumor	Metastatic		
+6891-FD-0282	Female	Unknown	Nephroblastoma, NOS	C74.9 : Adrenal gland, NOS	Complex mixed and stromal neoplasms	1325	C74.9 : Adrenal gland, NOS	1329	Tumor	Primary		
+6891-FD-0282_FP	Female	Unknown	Nephroblastoma, NOS	C74.9 : Adrenal gland, NOS	Complex mixed and stromal neoplasms	1325	C74.9 : Adrenal gland, NOS	1329	Tumor	Primary		
+6891-FD-0283	Male	White	Desmoplastic small round cell tumor	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	4357	C76.3 : Pelvis, NOS	4504	Tumor	Primary		
+6891-FD-0283_FP	Male	White	Desmoplastic small round cell tumor	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	4357	C76.3 : Pelvis, NOS	4504	Tumor	Primary		
+6891-FD-0284	Female	White	Neuroblastoma, NOS	C71.4 : Occipital lobe;C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	963	C76.2 : Abdomen, NOS	963	Tumor	Primary		
+6891-FD-0284_FP	Female	White	Neuroblastoma, NOS	C71.4 : Occipital lobe;C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	963	C76.2 : Abdomen, NOS	963	Tumor	Primary		
+6891-FD-0285	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5976	C41.9 : Bone, NOS	5976	Tumor	Primary		
+6891-FD-0285_FP	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5976	C41.9 : Bone, NOS	5976	Tumor	Primary		
+6891-FD-0287_FP	Male	Asian	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4456	C41.9 : Bone, NOS	4456	Tumor	Primary		
+6891-FD-0288	Male	White	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	8569	C77.9 : Lymph node, NOS	9502	Tumor	Metastatic		
+6891-FD-0288_FP	Male	White	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	8569	C77.9 : Lymph node, NOS	9502	Tumor	Metastatic		
+6891-FD-0289	Male	Black or African American;Hispanic or Latino	Nephroblastoma, NOS	C65.9 : Renal pelvis	Complex mixed and stromal neoplasms	1511	C65.9 : Renal pelvis	1511	Tumor	Primary		
+6891-FD-0289_FP	Male	Black or African American;Hispanic or Latino	Nephroblastoma, NOS	C65.9 : Renal pelvis	Complex mixed and stromal neoplasms	1511	C65.9 : Renal pelvis	1511	Tumor	Primary		
+6891-FD-0290_FP	Male	White	Undifferentiated sarcoma	C76.5 : Lower limb, NOS	Soft tissue tumors and sarcomas, NOS	6066	C76.5 : Lower limb, NOS	6391	Tumor	Regional		
+6891-FD-0291	Female	Unknown;White	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	417	C71.1 : Frontal lobe	1735	Tumor	Metastatic		
+6891-FD-0291_FP	Female	Unknown;White	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	417	C71.1 : Frontal lobe	1735	Tumor	Metastatic		
+6891-FD-0292	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	1479	C69.9 : Eye, NOS	1485	Tumor	Primary		
+6891-FD-0292_FP	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	1479	C69.9 : Eye, NOS	1485	Tumor	Primary		
+6891-FD-0293_FP	Female	Asian	Ewing sarcoma	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	5174	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5272	Tumor	Primary		
+6891-FD-0294_FP	Male	White	Embryonal rhabdomyosarcoma, NOS	C62.9 : Testis, NOS	Myomatous neoplasms	6266	C62.9 : Testis, NOS	6309	Tumor	Primary		
+6891-FD-0295_FP	Male	Unknown	Neuroblastoma, NOS	C77.0 : Lymph nodes of head, face and neck	Neuroepitheliomatous neoplasms	316	C77.0 : Lymph nodes of head, face and neck	1170	Tumor	Metastatic		
+6891-FD-0296	Male	White	Neuroblastoma, NOS	C22.0 : Liver	Neuroepitheliomatous neoplasms	614	C22.0 : Liver	846	Tumor	Metastatic		
+6891-FD-0296_FP	Male	White	Neuroblastoma, NOS	C22.0 : Liver	Neuroepitheliomatous neoplasms	614	C22.0 : Liver	846	Tumor	Metastatic		
+6891-FD-0297_FP	Male	Asian	Embryonal rhabdomyosarcoma, NOS	C76.1 : Thorax, NOS	Myomatous neoplasms	6366	C76.1 : Thorax, NOS	6898	Tumor	Metastatic		
+6891-FD-0298_FP	Female	White	Osteosarcoma, NOS	C76.5 : Lower limb, NOS	Osseous and chondromatous neoplasms	3801	C76.5 : Lower limb, NOS	5212	Tumor	Metastatic		
+6891-FD-0299_FP	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6004	C41.9 : Bone, NOS	6091	Tumor	Primary		
+6891-FD-0300	Male	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	3661	C34.9 : Lung, NOS	3898	Tumor	Metastatic		
+6891-FD-0300_FP	Male	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	3661	C34.9 : Lung, NOS	3898	Tumor	Metastatic		
+6891-FD-0301	Male	Black or African American	CIC-rearranged sarcoma	C76.0 : Head, face or neck, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	6719	C76.0 : Head, face or neck, NOS	6764	Tumor	Primary		
+6891-FD-0301_FP	Male	Black or African American	CIC-rearranged sarcoma	C76.0 : Head, face or neck, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	6719	C76.0 : Head, face or neck, NOS	6764	Tumor	Primary		
+6891-FD-0302	Male	Asian	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	2012	C49.3 : Connective, subcutaneous and other soft tissues of thorax	4614	Tumor	Metastatic		
+6891-FD-0302_FP	Male	Asian	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	2012	C49.3 : Connective, subcutaneous and other soft tissues of thorax	4614	Tumor	Metastatic		
+6891-FD-0303_FP	Female	Unknown	Alveolar rhabdomyosarcoma	C76.3 : Perineum, NOS	Myomatous neoplasms	6446	C76.3 : Perineum, NOS	6450	Tumor	Primary		
+6891-FD-0304_FP	Male	Unknown	Ewing sarcoma	C76.1 : Chest wall, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	6161	C76.1 : Chest wall, NOS	6260	Tumor	Primary		
+6891-FD-0305_FP	Female	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	2000	C74.9 : Adrenal gland, NOS	2093	Tumor	Primary		
+6891-FD-0306_FP	Male	Unknown	Neuroblastoma, NOS	C71.9 : Brain, NOS	Neuroepitheliomatous neoplasms	503	C71.9 : Brain, NOS	822	Tumor	Metastatic		
+6891-FD-0307	Male	Unknown	Malignant peripheral nerve sheath tumor, NOS	C34.1 : Upper lobe, lung	Nerve sheath tumors	3314	C34.1 : Upper lobe, lung	4205	Tumor	Metastatic		
+6891-FD-0307_FP	Male	Unknown	Malignant peripheral nerve sheath tumor, NOS	C34.1 : Upper lobe, lung	Nerve sheath tumors	3314	C34.1 : Upper lobe, lung	4205	Tumor	Metastatic		
+6891-FD-0308_FP	Male	Unknown	Neuroblastoma, NOS	C76.1 : Chest wall, NOS	Neuroepitheliomatous neoplasms	2674	C76.1 : Chest wall, NOS	3033	Tumor	Metastatic		
+6891-FD-0309	Male	White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	3343	C34.9 : Lung, NOS	4829	Tumor	Metastatic		
+6891-FD-0309_FP	Male	White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	3343	C34.9 : Lung, NOS	4829	Tumor	Metastatic		
+6891-FD-0310_FP	Female	White	Ewing sarcoma	C41.9 : Bone, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	11184	C41.9 : Bone, NOS	13455	Tumor	Metastatic		
+6891-FD-0311	Male	American Indian or Alaska Native;Hispanic or Latino	Desmoplastic small round cell tumor	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	Soft tissue tumors and sarcomas, NOS	9407	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	9620	Tumor	Metastatic		
+6891-FD-0311_FP	Male	American Indian or Alaska Native;Hispanic or Latino	Desmoplastic small round cell tumor	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	Soft tissue tumors and sarcomas, NOS	9407	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	9620	Tumor	Metastatic		
+6891-FD-0312	Female	White	Spindle cell sarcoma	C71.4 : Occipital lobe	Soft tissue tumors and sarcomas, NOS	600	C71.4 : Occipital lobe	770	Tumor	Metastatic		
+6891-FD-0312_FP	Female	White	Spindle cell sarcoma	C71.4 : Occipital lobe	Soft tissue tumors and sarcomas, NOS	600	C71.4 : Occipital lobe	770	Tumor	Metastatic		
+6891-FD-0313	Male	White	Ewing sarcoma	C40.2 : Tibia	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	4192	C40.2 : Tibia	4307	Tumor	Primary		
+6891-FD-0313_FP	Male	White	Ewing sarcoma	C40.2 : Tibia	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	4192	C40.2 : Tibia	4307	Tumor	Primary		
+6891-FD-0314	Male	Asian	Ependymoma, anaplastic	C76.2 : Abdomen, NOS	Gliomas	2195	C76.2 : Abdomen, NOS	3163	Tumor	Metastatic		
+6891-FD-0314_FP	Male	Asian	Ependymoma, anaplastic	C76.2 : Abdomen, NOS	Gliomas	2195	C76.2 : Abdomen, NOS	3163	Tumor	Metastatic		
+6891-FD-0315	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9121	C41.9 : Bone, NOS	9216	Tumor	Primary		
+6891-FD-0315_FP	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9121	C41.9 : Bone, NOS	9216	Tumor	Primary		
+6891-FD-0316	Male	Asian	Synovial sarcoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Synovial-like neoplasms	10783	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	11763	Tumor	Metastatic		
+6891-FD-0316_FP	Male	Asian	Synovial sarcoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Synovial-like neoplasms	10783	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	11763	Tumor	Metastatic		
+6891-FD-0317	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	6775	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	6923	Tumor	Primary		
+6891-FD-0317_FP	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	6775	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	6923	Tumor	Primary		
+6891-FD-0318	Female	Unknown	Alveolar rhabdomyosarcoma	C71.9 : Brain, NOS	Myomatous neoplasms	1865	C71.9 : Brain, NOS	2322	Tumor	Metastatic		
+6891-FD-0318_FP	Female	Unknown	Alveolar rhabdomyosarcoma	C71.9 : Brain, NOS	Myomatous neoplasms	1865	C71.9 : Brain, NOS	2322	Tumor	Metastatic		
+6891-FD-0319	Female	Hispanic or Latino;White	Nephroblastoma, NOS	C22.0 : Liver	Complex mixed and stromal neoplasms	2342	C22.0 : Liver	2726	Tumor	Metastatic		
+6891-FD-0319_FP	Female	Hispanic or Latino;White	Nephroblastoma, NOS	C22.0 : Liver	Complex mixed and stromal neoplasms	2342	C22.0 : Liver	2726	Tumor	Metastatic		
+6891-FD-0320	Female	White	Neuroblastoma, NOS	C71.4 : Occipital lobe;C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	963	C71.4 : Occipital lobe	1225	Tumor	Metastatic		
+6891-FD-0320_FP	Female	White	Neuroblastoma, NOS	C71.4 : Occipital lobe;C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	963	C71.4 : Occipital lobe	1225	Tumor	Metastatic		
+6891-FD-0321	Male	Asian	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5251	C41.9 : Bone, NOS	5251	Tumor	Primary		
+6891-FD-0322	Male	Black or African American	Sarcoma with BCOR genetic alterations	C40.2 : Tibia	Not Reported	6048	C40.2 : Tibia	6181	Tumor	Primary		
+6891-FD-0322_FP	Male	Black or African American	Sarcoma with BCOR genetic alterations	C40.2 : Tibia	Not Reported	6048	C40.2 : Tibia	6181	Tumor	Primary		
+6891-FD-0323	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C41.9 : Bone, NOS	4022	Tumor	Primary		
+6891-FD-0323_FP	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C41.9 : Bone, NOS	4022	Tumor	Primary		
+6891-FD-0324	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6004	C41.9 : Bone, NOS	6004	Tumor	Primary		
+6891-FD-0325	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C41.9 : Bone, NOS	4106	Tumor	Primary		
+6891-FD-0325_FP	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C41.9 : Bone, NOS	4106	Tumor	Primary		
+6891-FD-0326	Male	White	Ewing sarcoma	C38.4 : Pleura, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	15074	C38.4 : Pleura, NOS	15398	Tumor	Metastatic		
+6891-FD-0326_FP	Male	White	Ewing sarcoma	C38.4 : Pleura, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	15074	C38.4 : Pleura, NOS	15398	Tumor	Metastatic		
+6891-FD-0327	Male	White	Neuroblastoma, NOS	C64.9 : Kidney, NOS	Neuroepitheliomatous neoplasms	448	C64.9 : Kidney, NOS	545	Tumor	Primary		
+6891-FD-0327_FP	Male	White	Neuroblastoma, NOS	C64.9 : Kidney, NOS	Neuroepitheliomatous neoplasms	448	C64.9 : Kidney, NOS	545	Tumor	Primary		
+6891-FD-0328	Female	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C76.4 : Upper limb, NOS	Myomatous neoplasms	5256	C76.4 : Upper limb, NOS	5672	Tumor	Metastatic		
+6891-FD-0328_FP	Female	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C76.4 : Upper limb, NOS	Myomatous neoplasms	5256	C76.4 : Upper limb, NOS	5672	Tumor	Metastatic		
+6891-FD-0329	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	3781	C34.9 : Lung, NOS	5646	Tumor	Metastatic		
+6891-FD-0329_FP	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	3781	C34.9 : Lung, NOS	5646	Tumor	Metastatic		
+6891-FD-0330	Male	Black or African American	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	8125	C77.9 : Lymph node, NOS	8296	Tumor	Metastatic		
+6891-FD-0330_FP	Male	Black or African American	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	8125	C77.9 : Lymph node, NOS	8296	Tumor	Metastatic		
+6891-FD-0331	Female	Unknown;White	Yolk sac tumor, NOS	C41.4 : Pelvic bones, sacrum, coccyx and associated joints	Germ cell neoplasms	687	C41.4 : Pelvic bones, sacrum, coccyx and associated joints	1853	Tumor	Regional		
+6891-FD-0331_FP	Female	Unknown;White	Yolk sac tumor, NOS	C41.4 : Pelvic bones, sacrum, coccyx and associated joints	Germ cell neoplasms	687	C41.4 : Pelvic bones, sacrum, coccyx and associated joints	1853	Tumor	Regional		
+6891-FD-0332	Female	White	Alveolar rhabdomyosarcoma	C76.2 : Abdomen, NOS	Myomatous neoplasms	6397	C76.2 : Abdomen, NOS	7475	Tumor	Regional		
+6891-FD-0332_FP	Female	White	Alveolar rhabdomyosarcoma	C76.2 : Abdomen, NOS	Myomatous neoplasms	6397	C76.2 : Abdomen, NOS	7475	Tumor	Regional		
+6891-FD-0333	Female	Black or African American	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	824	C69.9 : Eye, NOS	826	Tumor	Primary		
+6891-FD-0333_FP	Female	Black or African American	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	824	C69.9 : Eye, NOS	826	Tumor	Primary		
+6891-FD-0334	Female	Unknown	Neuroblastoma, NOS	C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	1252	C76.2 : Abdomen, NOS	1840	Tumor	Regional		
+6891-FD-0334_FP	Female	Unknown	Neuroblastoma, NOS	C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	1252	C76.2 : Abdomen, NOS	1840	Tumor	Regional		
+6891-FD-0335	Male	White	Desmoplastic small round cell tumor	C48.0 : Retroperitoneum	Soft tissue tumors and sarcomas, NOS	8441	C48.0 : Retroperitoneum	9792	Tumor	Metastatic		
+6891-FD-0335_FP	Male	White	Desmoplastic small round cell tumor	C48.0 : Retroperitoneum	Soft tissue tumors and sarcomas, NOS	8441	C48.0 : Retroperitoneum	9792	Tumor	Metastatic		
+6891-FD-0336	Male	White	Desmoplastic small round cell tumor	C16.9 : Stomach, NOS	Soft tissue tumors and sarcomas, NOS	4604	C16.9 : Stomach, NOS	5281	Tumor	Regional		
+6891-FD-0336_FP	Male	White	Desmoplastic small round cell tumor	C16.9 : Stomach, NOS	Soft tissue tumors and sarcomas, NOS	4604	C16.9 : Stomach, NOS	5281	Tumor	Regional		
+6891-FD-0337	Male	White	Alveolar rhabdomyosarcoma	C42.1 : Bone marrow	Myomatous neoplasms	6705	C42.1 : Bone marrow	7917	Tumor	Metastatic		
+6891-FD-0337_FP	Male	White	Alveolar rhabdomyosarcoma	C42.1 : Bone marrow	Myomatous neoplasms	6705	C42.1 : Bone marrow	7917	Tumor	Metastatic		
+6891-FD-0338	Female	White	Alveolar soft part sarcoma	C34.9 : Lung, NOS	Granular cell tumors and alveolar soft part sarcomas	17736	C34.9 : Lung, NOS	19904	Tumor	Metastatic		
+6891-FD-0338_FP	Female	White	Alveolar soft part sarcoma	C34.9 : Lung, NOS	Granular cell tumors and alveolar soft part sarcomas	17736	C34.9 : Lung, NOS	19904	Tumor	Metastatic		
+6891-FD-0339	Female	Unknown;White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	2176	C34.9 : Lung, NOS	8710	Tumor	Metastatic		
+6891-FD-0339_FP	Female	Unknown;White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	2176	C34.9 : Lung, NOS	8710	Tumor	Metastatic		
+6891-FD-0340	Female	Hispanic or Latino;White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	3625	C41.9 : Bone, NOS	3710	Tumor	Primary		
+6891-FD-0340_FP	Female	Hispanic or Latino;White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	3625	C41.9 : Bone, NOS	3710	Tumor	Primary		
+6891-FD-0341	Male	White	Sarcoma with BCOR genetic alterations	C41.9 : Bone, NOS	Not Reported	3075	C41.9 : Bone, NOS	3075	Tumor	Primary		
+6891-FD-0341_FP	Male	White	Sarcoma with BCOR genetic alterations	C41.9 : Bone, NOS	Not Reported	3075	C41.9 : Bone, NOS	3075	Tumor	Primary		
+6891-FD-0342	Male	Asian	Germinoma	C71.4 : Occipital lobe	Germ cell neoplasms;Germ cell tumors	6714	C71.4 : Occipital lobe	6794	Tumor	Metastatic		
+6891-FD-0342_FP	Male	Asian	Germinoma	C71.4 : Occipital lobe	Germ cell neoplasms;Germ cell tumors	6714	C71.4 : Occipital lobe	6794	Tumor	Metastatic		
+6891-FD-0343	Male	White	Embryonal rhabdomyosarcoma, NOS	C76.3 : Pelvis, NOS	Myomatous neoplasms	1857	C76.3 : Pelvis, NOS	2375	Tumor	Regional		
+6891-FD-0343_FP	Male	White	Embryonal rhabdomyosarcoma, NOS	C76.3 : Pelvis, NOS	Myomatous neoplasms	1857	C76.3 : Pelvis, NOS	2375	Tumor	Regional		
+6891-FD-0344	Male	White	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	1302	C49.3 : Connective, subcutaneous and other soft tissues of thorax	1640	Tumor	Regional		
+6891-FD-0344_FP	Male	White	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	1302	C49.3 : Connective, subcutaneous and other soft tissues of thorax	1640	Tumor	Regional		
+6891-FD-0345	Male	White	Desmoplastic small round cell tumor	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	15417	C76.3 : Pelvis, NOS	15557	Tumor	Primary		
+6891-FD-0345_FP	Male	White	Desmoplastic small round cell tumor	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	15417	C76.3 : Pelvis, NOS	15557	Tumor	Primary		
+6891-FD-0346	Female	White	Teratoma with malignant transformation	C76.2 : Abdomen, NOS	Not Reported	2771	C76.2 : Abdomen, NOS	3018	Tumor	Metastatic		
+6891-FD-0346_FP	Female	White	Teratoma with malignant transformation	C76.2 : Abdomen, NOS	Not Reported	2771	C76.2 : Abdomen, NOS	3018	Tumor	Metastatic		
+6891-FD-0347	Male	Unknown	Neuroblastoma, NOS	C76.3 : Pelvis, NOS	Neuroepitheliomatous neoplasms	1063	C76.3 : Pelvis, NOS	2017	Tumor	Regional		
+6891-FD-0347_FP	Male	Unknown	Neuroblastoma, NOS	C76.3 : Pelvis, NOS	Neuroepitheliomatous neoplasms	1063	C76.3 : Pelvis, NOS	2017	Tumor	Regional		
+6891-FD-0348	Male	Asian	Osteosarcoma, NOS	C80 : UNKNOWN PRIMARY SITE	Osseous and chondromatous neoplasms	6448	C80 : UNKNOWN PRIMARY SITE	7366	Tumor	Metastatic		
+6891-FD-0348_FP	Male	Asian	Osteosarcoma, NOS	C80 : UNKNOWN PRIMARY SITE	Osseous and chondromatous neoplasms	6448	C80 : UNKNOWN PRIMARY SITE	7366	Tumor	Metastatic		
+6891-FD-0349	Female	Black or African American;Hispanic or Latino	CIC-rearranged sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	7976	C34.9 : Lung, NOS	8838	Tumor	Regional		
+6891-FD-0349_FP	Female	Black or African American;Hispanic or Latino	CIC-rearranged sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	7976	C34.9 : Lung, NOS	8838	Tumor	Regional		
+6891-FD-0350	Male	White	Burkitt lymphoma, NOS	C41.1 : Mandible	Hodgkin and non-Hodgkin lymphomas	4965	C41.1 : Mandible	7743	Tumor	Metastatic		
+6891-FD-0350_FP	Male	White	Burkitt lymphoma, NOS	C41.1 : Mandible	Hodgkin and non-Hodgkin lymphomas	4965	C41.1 : Mandible	7743	Tumor	Metastatic		
+6891-FD-0351	Male	Asian	Ewing sarcoma	C76.3 : Pelvis, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7183	C76.3 : Pelvis, NOS	7183	Tumor	Primary		
+6891-FD-0351_FP	Male	Asian	Ewing sarcoma	C76.3 : Pelvis, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7183	C76.3 : Pelvis, NOS	7183	Tumor	Primary		
+6891-FD-0352	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	5906	C34.9 : Lung, NOS	6056	Tumor	Metastatic		
+6891-FD-0352_FP	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	5906	C34.9 : Lung, NOS	6056	Tumor	Metastatic		
+6891-FD-0353	Male	Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	838	C69.9 : Eye, NOS	1461	Tumor	Regional		
+6891-FD-0353_FP	Male	Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	838	C69.9 : Eye, NOS	1461	Tumor	Regional		
+6891-FD-0354	Male	Unknown;White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5407	C41.9 : Bone, NOS	5407	Tumor	Primary		
+6891-FD-0354_FP	Male	Unknown;White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5407	C41.9 : Bone, NOS	5407	Tumor	Primary		
+6891-FD-0355	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	825	C69.9 : Eye, NOS	831	Tumor	Primary		
+6891-FD-0355_FP	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	825	C69.9 : Eye, NOS	831	Tumor	Primary		
+6891-FD-0356	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C34.9 : Lung, NOS	4288	Tumor	Metastatic		
+6891-FD-0357	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	794	C74.9 : Adrenal gland, NOS	871	Tumor	Primary		
+6891-FD-0357_FP	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	794	C74.9 : Adrenal gland, NOS	871	Tumor	Primary		
+6891-FD-0358	Male	Asian;Unknown	Olfactory neuroblastoma	C22.0 : Liver	Neuroepitheliomatous neoplasms	3799	C22.0 : Liver	4264	Tumor	Metastatic		
+6891-FD-0358_FP	Male	Asian;Unknown	Olfactory neuroblastoma	C22.0 : Liver	Neuroepitheliomatous neoplasms	3799	C22.0 : Liver	4264	Tumor	Metastatic		
+6891-FD-0359	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	9823	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	10327	Tumor	Primary		
+6891-FD-0359_FP	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	9823	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	10327	Tumor	Primary		
+6891-FD-0360	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	306	C69.9 : Eye, NOS	318	Tumor	Primary		
+6891-FD-0360_FP	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	306	C69.9 : Eye, NOS	318	Tumor	Primary		
+6891-FD-0361	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	4833	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5056	Tumor	Primary		
+6891-FD-0361_FP	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	4833	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5056	Tumor	Primary		
+6891-FD-0362	Male	Asian	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	613	C69.9 : Eye, NOS	1021	Tumor	Primary		
+6891-FD-0362_FP	Male	Asian	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	613	C69.9 : Eye, NOS	1021	Tumor	Primary		
+6891-FD-0363	Male	Asian	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5251	C41.9 : Bone, NOS	5346	Tumor	Primary		
+6891-FD-0363_FP	Male	Asian	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5251	C41.9 : Bone, NOS	5346	Tumor	Primary		
+6891-FD-0364	Female	White	Embryonal rhabdomyosarcoma, NOS	C06.0 : Cheek mucosa	Myomatous neoplasms	2548	C06.0 : Cheek mucosa	2555	Tumor	Primary		
+6891-FD-0364_FP	Female	White	Embryonal rhabdomyosarcoma, NOS	C06.0 : Cheek mucosa	Myomatous neoplasms	2548	C06.0 : Cheek mucosa	2555	Tumor	Primary		
+6891-FD-0365	Male	Unknown	Squamous cell carcinoma, large cell, nonkeratinizing, NOS	C76.1 : Chest wall, NOS	Squamous cell neoplasms	5818	C76.1 : Chest wall, NOS	5995	Tumor	Metastatic		
+6891-FD-0365_FP	Male	Unknown	Squamous cell carcinoma, large cell, nonkeratinizing, NOS	C76.1 : Chest wall, NOS	Squamous cell neoplasms	5818	C76.1 : Chest wall, NOS	5995	Tumor	Metastatic		
+6891-FD-0366	Male	White	Neuroblastoma, NOS	C41.1 : Mandible	Neuroepitheliomatous neoplasms	3277	C41.1 : Mandible	4997	Tumor	Metastatic		
+6891-FD-0366_FP	Male	White	Neuroblastoma, NOS	C41.1 : Mandible	Neuroepitheliomatous neoplasms	3277	C41.1 : Mandible	4997	Tumor	Metastatic		
+6891-FD-0367	Female	Unknown;White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	2176	C34.9 : Lung, NOS	9200	Tumor	Metastatic		
+6891-FD-0367_FP	Female	Unknown;White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	2176	C34.9 : Lung, NOS	9200	Tumor	Metastatic		
+6891-FD-0368	Female	White	Malignant peripheral nerve sheath tumor, NOS	C76.5 : Lower limb, NOS	Nerve sheath tumors	7392	C76.5 : Lower limb, NOS	7392	Tumor	Primary		
+6891-FD-0368_FP	Female	White	Malignant peripheral nerve sheath tumor, NOS	C76.5 : Lower limb, NOS	Nerve sheath tumors	7392	C76.5 : Lower limb, NOS	7392	Tumor	Primary		
+6891-FD-0369	Male	Unknown	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	1781	C64.9 : Kidney, NOS	1868	Tumor	Primary		
+6891-FD-0369_FP	Male	Unknown	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	1781	C64.9 : Kidney, NOS	1868	Tumor	Primary		
+6891-FD-0370	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6396	C41.9 : Bone, NOS	6483	Tumor	Primary		
+6891-FD-0370_FP	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6396	C41.9 : Bone, NOS	6483	Tumor	Primary		
+6891-FD-0371	Male	Asian	Desmoplastic small round cell tumor	C80 : UNKNOWN PRIMARY SITE	Soft tissue tumors and sarcomas, NOS	11587	C80 : UNKNOWN PRIMARY SITE	12049	Tumor	Primary		
+6891-FD-0371_FP	Male	Asian	Desmoplastic small round cell tumor	C80 : UNKNOWN PRIMARY SITE	Soft tissue tumors and sarcomas, NOS	11587	C80 : UNKNOWN PRIMARY SITE	12049	Tumor	Primary		
+6891-FD-0372	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	778	C69.9 : Eye, NOS	809	Tumor	Primary		
+6891-FD-0372_FP	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	778	C69.9 : Eye, NOS	809	Tumor	Primary		
+6891-FD-0373	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4459	C41.9 : Bone, NOS	4593	Tumor	Primary		
+6891-FD-0373_FP	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4459	C41.9 : Bone, NOS	4593	Tumor	Primary		
+6891-FD-0374	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	1227	C69.9 : Eye, NOS	1239	Tumor	Primary		
+6891-FD-0374_FP	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	1227	C69.9 : Eye, NOS	1239	Tumor	Primary		
+6891-FD-0375	Female	White	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	490	C64.9 : Kidney, NOS	540	Tumor	Primary		
+6891-FD-0375_FP	Female	White	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	490	C64.9 : Kidney, NOS	540	Tumor	Primary		
+6891-FD-0376	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	573	C69.9 : Eye, NOS	592	Tumor	Primary		
+6891-FD-0376_FP	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	573	C69.9 : Eye, NOS	592	Tumor	Primary		
+6891-FD-0377	Female	Unknown	Telangiectatic osteosarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	Osseous and chondromatous neoplasms	6052	C40.0 : Long bones of upper limb, scapula and associated joints	6150	Tumor	Primary		
+6891-FD-0377_FP	Female	Unknown	Telangiectatic osteosarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	Osseous and chondromatous neoplasms	6052	C40.0 : Long bones of upper limb, scapula and associated joints	6150	Tumor	Primary		
+6891-FD-0378	Male	Black or African American;Hispanic or Latino	Desmoplastic small round cell tumor	C38.0 : Heart	Soft tissue tumors and sarcomas, NOS	5481	C38.0 : Heart	5803	Tumor	Primary		
+6891-FD-0378_FP	Male	Black or African American;Hispanic or Latino	Desmoplastic small round cell tumor	C38.0 : Heart	Soft tissue tumors and sarcomas, NOS	5481	C38.0 : Heart	5803	Tumor	Primary		
+6891-FD-0379	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6214	C41.9 : Bone, NOS	6576	Tumor	Primary		
+6891-FD-0380	Male	White	Alveolar rhabdomyosarcoma	C76.2 : Abdomen, NOS	Myomatous neoplasms	6830	C76.2 : Abdomen, NOS	7086	Tumor	Metastatic		
+6891-FD-0381	Female	White	Carcinoma, NOS	C77.0 : Lymph nodes of head, face and neck;C77.9 : Lymph node, NOS	Epithelial neoplasms, NOS	1124	C77.0 : Lymph nodes of head, face and neck	4417	Tumor	Metastatic		
+6891-FD-0382	Male	Black or African American;Hispanic or Latino	Hemangiosarcoma	C80 : UNKNOWN PRIMARY SITE	Blood vessel tumors	4774	C80 : UNKNOWN PRIMARY SITE	5178	Tumor	Metastatic		
+6891-FD-0383	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	407	C74.9 : Adrenal gland, NOS	509	Tumor	Primary		
+6891-FD-0384	Male	White	Hepatoblastoma, NOS	C22.0 : Liver;C34.9 : Lung, NOS	Complex mixed and stromal neoplasms	644	C22.0 : Liver	938	Tumor	Regional		
+6891-FD-0385	Male	White	Hepatoblastoma, NOS	C34.3 : Lower lobe, lung	Complex mixed and stromal neoplasms	669	C34.3 : Lower lobe, lung	1114	Tumor	Metastatic		
+6891-FD-0386	Male	Asian	Retinoblastoma, NOS	C77.9 : Lymph node, NOS;C48.0 : Retroperitoneum	Neuroepitheliomatous neoplasms	268	C48.0 : Retroperitoneum	926	Tumor	Metastatic		
+6891-FD-0387	Male	Black or African American;Hispanic or Latino	Osteosarcoma, NOS	C41.0 : Bones of skull and face and associated joints	Osseous and chondromatous neoplasms	6923	C41.0 : Bones of skull and face and associated joints	6987	Tumor	Primary		
+6891-FD-0388	Male	Asian	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4130	C34.9 : Lung, NOS	5099	Tumor	Metastatic		
+6891-FD-0389	Female	White	Rhabdoid tumor, NOS	C76.2 : Abdomen, NOS	Complex mixed and stromal neoplasms	6024	C76.2 : Abdomen, NOS	6112	Tumor	Primary		
+6891-FD-0390	Male	Hispanic or Latino;White	Diffuse large B-cell lymphoma, NOS	C77.0 : Lymph nodes of head, face and neck	Hodgkin and non-Hodgkin lymphomas	6426	C77.0 : Lymph nodes of head, face and neck	6804	Tumor	Metastatic		
+6891-FD-0391	Female	White	Leiomyosarcoma, NOS	C34.3 : Lower lobe, lung	Myomatous neoplasms	7752	C34.3 : Lower lobe, lung	9373	Tumor	Metastatic		
+6891-FD-0392	Female	White	Embryonal rhabdomyosarcoma, NOS	C77.9 : Lymph node, NOS	Myomatous neoplasms	1836	C77.9 : Lymph node, NOS	1941	Tumor	Metastatic		
+6891-FD-0393	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4402	C34.9 : Lung, NOS	9968	Tumor	Metastatic		
+6891-FD-0394	Female	Asian	Fibroblastic osteosarcoma	C41 : BONES, JOINTS AND ARTICULAR CARTILAGE OF OTHER AND UNSPECIFIED SITES	Osseous and chondromatous neoplasms	3561	C41 : BONES, JOINTS AND ARTICULAR CARTILAGE OF OTHER AND UNSPECIFIED SITES	4586	Tumor	Metastatic		
+6891-FD-0395	Female	White	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	2040	C71.1 : Frontal lobe	2458	Tumor	Metastatic		
+6891-FD-0396	Male	White	Nephroblastoma, NOS	C34.3 : Lower lobe, lung	Complex mixed and stromal neoplasms	2730	C34.3 : Lower lobe, lung	8359	Tumor	Metastatic		
+6891-FD-0397	Female	White	Rhabdomyosarcoma, NOS	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Myomatous neoplasms	2562	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	3045	Tumor	Metastatic		
+6891-FD-0398	Female	Unknown	Secretory carcinoma	C76.1 : Chest wall, NOS	Ductal and lobular neoplasms	3364	C76.1 : Chest wall, NOS	5614	Tumor	Regional		
+6891-FD-0399	Male	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.4 : Upper limb, NOS	Nerve sheath tumors	5722	C76.4 : Upper limb, NOS	5722	Tumor	Primary		
+6891-FD-0400	Female	White	Embryonal rhabdomyosarcoma, NOS	C18.9 : Colon, NOS	Myomatous neoplasms	1751	C18.9 : Colon, NOS	1944	Tumor	Primary		
+6891-FD-0401	Female	Black or African American	Embryonal rhabdomyosarcoma, NOS	C52.9 : Vagina, NOS	Myomatous neoplasms	875	C52.9 : Vagina, NOS	1009	Tumor	Primary		
+6891-FD-0402	Male	Unknown	Osteosarcoma, NOS	C76.5 : Lower limb, NOS	Osseous and chondromatous neoplasms	5920	C76.5 : Lower limb, NOS	5920	Tumor	Primary		
+6891-FD-0403	Female	White	Carcinoma, NOS	C77.0 : Lymph nodes of head, face and neck;C77.9 : Lymph node, NOS	Epithelial neoplasms, NOS	1124	C77.9 : Lymph node, NOS	4487	Tumor	Metastatic		
+6891-FD-0404	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9402	C41.9 : Bone, NOS	9420	Tumor	Primary		
+6891-FD-0405	Male	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	6392	C34.9 : Lung, NOS	7125	Tumor	Metastatic		
+6891-FD-0406	Male	Asian	Fibroblastic osteosarcoma	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	14062	C34.9 : Lung, NOS	15323	Tumor	Metastatic		
+6891-FD-0407	Male	White	Nephroblastoma, NOS	C26.0 : Intestinal tract, NOS	Complex mixed and stromal neoplasms	1397	C26.0 : Intestinal tract, NOS	2541	Tumor	Metastatic		
+6891-FD-0408	Male	White	Desmoplastic small round cell tumor	C15.9 : Esophagus, NOS;C20.9 : Rectum, NOS	Soft tissue tumors and sarcomas, NOS	6656	C20.9 : Rectum, NOS	6819	Tumor	Metastatic		
+6891-FD-0409	Male	White	Desmoplastic small round cell tumor	C22.0 : Liver	Soft tissue tumors and sarcomas, NOS	4814	C22.0 : Liver	5759	Tumor	Metastatic		
+6891-FD-0410	Female	White	Embryonal rhabdomyosarcoma, NOS	C11.9 : Nasopharynx, NOS	Myomatous neoplasms	1778	C11.9 : Nasopharynx, NOS	2527	Tumor	Regional		
+6891-FD-0411	Female	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.1 : Chest wall, NOS	Nerve sheath tumors	2581	C76.1 : Chest wall, NOS	2610	Tumor	Primary		
+6891-FD-0412	Male	White	Ewing sarcoma	C80 : UNKNOWN PRIMARY SITE	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7541	C80 : UNKNOWN PRIMARY SITE	9218	Tumor	Metastatic		
+6891-FD-0413	Female	White	Neuroblastoma, NOS	C15.9 : Esophagus, NOS	Neuroepitheliomatous neoplasms	1035	C15.9 : Esophagus, NOS	1565	Tumor	Metastatic		
+6891-FD-0414	Male	White	Synovial sarcoma, NOS	C34.3 : Lower lobe, lung	Synovial-like neoplasms	10498	C34.3 : Lower lobe, lung	12389	Tumor	Metastatic		
+6891-FD-0415	Male	White	Hepatoblastoma, NOS	C22.0 : Liver;C34.9 : Lung, NOS	Complex mixed and stromal neoplasms	644	C34.9 : Lung, NOS	1227	Tumor	Metastatic		
+6891-FD-0416	Male	White	Neuroblastoma, NOS	C77.9 : Lymph node, NOS	Neuroepitheliomatous neoplasms	470	C77.9 : Lymph node, NOS	1351	Tumor	Metastatic		
+6891-FD-0417	Male	White	Neuroblastoma, NOS	C40.9 : Bone of limb, NOS	Neuroepitheliomatous neoplasms	1188	C40.9 : Bone of limb, NOS	2680	Tumor	Metastatic		
+6891-FD-0418	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	858	C74.9 : Adrenal gland, NOS	983	Tumor	Primary		
+6891-FD-0419	Female	White	Ewing sarcoma	C41.9 : Bone, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	8985	C41.9 : Bone, NOS	9128	Tumor	Primary		
+6891-FD-0420	Male	White	Undifferentiated sarcoma	C76.5 : Lower limb, NOS	Soft tissue tumors and sarcomas, NOS	6066	C76.5 : Lower limb, NOS	6087	Tumor	Primary		
+6891-FD-0422	Male	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C38.2 : Posterior mediastinum	Myomatous neoplasms	1816	C38.2 : Posterior mediastinum	3424	Tumor	Metastatic		
+6891-FD-0423	Male	Hispanic or Latino;White	Osteosarcoma, NOS	C34.1 : Upper lobe, lung	Osseous and chondromatous neoplasms	6587	C34.1 : Upper lobe, lung	7104	Tumor	Metastatic		
+6891-FD-0424	Male	White	Osteosarcoma, NOS	C76.3 : Pelvis, NOS	Osseous and chondromatous neoplasms	5710	C76.3 : Pelvis, NOS	5772	Tumor	Primary		
+6891-FD-0425	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4073	C41.9 : Bone, NOS	4073	Tumor	Primary		
+6891-FD-0426	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9402	C41.9 : Bone, NOS	9544	Tumor	Primary		
+6891-FD-0427	Male	White	Diffuse midline glioma, H3 K27M-mutant	C71.9 : Brain, NOS	Gliomas	2503	C71.9 : Brain, NOS	3357	Tumor	Primary		
+6891-FD-0428	Male	White	Neuroblastoma, NOS	C41.0 : Bones of skull and face and associated joints	Neuroepitheliomatous neoplasms	3363	C41.0 : Bones of skull and face and associated joints	4560	Tumor	Metastatic		
+6891-FD-0429	Female	White	Alveolar rhabdomyosarcoma	C56.9 : Ovary	Myomatous neoplasms	3689	C56.9 : Ovary	4570	Tumor	Metastatic		
+6891-FD-0430	Male	Hispanic or Latino;White	Neoplasm, malignant	C22.0 : Liver	Neoplasms, NOS	6624	C22.0 : Liver	7197	Tumor	Metastatic		
+6891-FD-0431	Male	White	Ewing sarcoma	C71.4 : Occipital lobe	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7195	C71.4 : Occipital lobe	11750	Tumor	Metastatic		
+6891-FD-0432	Male	Asian	Retinoblastoma, NOS	C77.9 : Lymph node, NOS;C48.0 : Retroperitoneum	Neuroepitheliomatous neoplasms	268	C77.9 : Lymph node, NOS	1216	Tumor	Metastatic		
+6891-FD-0433	Male	Black or African American	CIC-rearranged sarcoma	C80 : UNKNOWN PRIMARY SITE	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	93	C80 : UNKNOWN PRIMARY SITE	294	Tumor	Metastatic		
+6891-FD-0434	Male	White	Desmoplastic small round cell tumor	C22.0 : Liver	Soft tissue tumors and sarcomas, NOS	5922	C22.0 : Liver	6067	Tumor	Primary		
+6891-FD-0435	Female	White	Undifferentiated sarcoma	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	3874	C76.3 : Pelvis, NOS	4638	Tumor	Regional		
+6891-FD-0436	Male	White	Mesenchymal chondrosarcoma	C41.2 : Vertebral column	Chondro-osseous tumors;CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Osseous and chondromatous neoplasms	9062	C41.2 : Vertebral column	10600	Tumor	Metastatic		
+6891-FD-0437	Female	Unknown;White	Chondroblastic osteosarcoma	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4201	C34.9 : Lung, NOS	5093	Tumor	Metastatic		
+6891-FD-0438	Female	White	Rhabdomyosarcoma, NOS	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	Myomatous neoplasms	16351	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	16374	Tumor	Primary		
+6891-FD-0439	Female	White	Malignant peripheral nerve sheath tumor, NOS	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	Nerve sheath tumors	10036	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	10773	Tumor	Metastatic		
+6891-FD-0440	Male	Hispanic or Latino;White	Ewing sarcoma	C71.2 : Temporal lobe	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	12696	C71.2 : Temporal lobe	13280	Tumor	Metastatic		
+6891-FD-0441	Female	White	Osteosarcoma, NOS	C04.8 : Overlapping lesion of floor of mouth	Osseous and chondromatous neoplasms	8198	C04.8 : Overlapping lesion of floor of mouth	8272	Tumor	Primary		
+6891-FD-0442	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5732	C41.9 : Bone, NOS	5833	Tumor	Primary		
+6891-FD-0443	Male	White	Rhabdoid tumor, NOS	C80 : UNKNOWN PRIMARY SITE	Complex mixed and stromal neoplasms	361	C80 : UNKNOWN PRIMARY SITE	361	Tumor	Metastatic		
+6891-FD-0444	Male	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.5 : Lower limb, NOS	Nerve sheath tumors	10041	C76.5 : Lower limb, NOS	10057	Tumor	Primary		
+6891-FD-0445	Male	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C76.5 : Lower limb, NOS	Myomatous neoplasms	2462	C76.5 : Lower limb, NOS	2700	Tumor	Metastatic		
+6891-FD-0446	Male	White	Chondroblastic osteosarcoma	C76.5 : Lower limb, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5828	C76.5 : Lower limb, NOS	5828	Tumor	Primary		
+6891-FD-0447	Female	White	Alveolar rhabdomyosarcoma	C76.5 : Foot, NOS	Myomatous neoplasms	2952	C76.5 : Foot, NOS	4173	Tumor	Regional		
+6891-FD-0448	Male	Asian	Osteosarcoma, NOS	C34.3 : Lower lobe, lung	Osseous and chondromatous neoplasms	4184	C34.3 : Lower lobe, lung	4782	Tumor	Metastatic		
+6891-FD-0449	Female	Asian	Ewing sarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	10291	C40.0 : Long bones of upper limb, scapula and associated joints	10388	Tumor	Primary		
+6891-FD-0450	Male	White	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	817	C49.3 : Connective, subcutaneous and other soft tissues of thorax	2873	Tumor	Regional		
+6891-FD-0451	Female	White	Alveolar rhabdomyosarcoma	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	Myomatous neoplasms	324	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	443	Tumor	Primary		
+6891-FD-0452	Male	Unknown	Desmoplastic small round cell tumor	C80 : UNKNOWN PRIMARY SITE	Soft tissue tumors and sarcomas, NOS	10654	C80 : UNKNOWN PRIMARY SITE	10799	Tumor	Primary		
+6891-FD-0453	Male	Hispanic or Latino;White	CNS embryonal tumor, NOS	C71.7 : Brain stem	Gliomas	6632	C71.7 : Brain stem	6632	Tumor	Primary		
+6891-FD-0454	Male	Black or African American	Mature T-cell lymphoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Mature T- and NK-cell lymphomas	5019	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	5594	Tumor	Primary		
+6891-FD-0455	Female	Black or African American	Teratoma with malignant transformation	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Not Reported	3736	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5207	Tumor	Regional		
+6891-FD-0456	Male	White	Solitary fibrous tumor, NOS	C76.3 : Pelvis, NOS	Fibromatous neoplasms	12606	C76.3 : Pelvis, NOS	14231	Tumor	Metastatic		
+6891-FD-0457	Male	White	Chondroblastic osteosarcoma	C76.5 : Lower limb, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5828	C41.9 : Bone, NOS	5916	Tumor	Primary		
+6891-FD-0458	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4823	C34.9 : Lung, NOS	5460	Tumor	Metastatic		
+6891-FD-0460	Male	Hispanic or Latino;Unknown	Chondroblastic osteosarcoma	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4977	C34.9 : Lung, NOS	5485	Tumor	Metastatic		
+6891-FD-0461	Female	White	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	1653	C64.9 : Kidney, NOS	1655	Tumor	Primary		
+6891-FD-0462	Male	White	Embryonal rhabdomyosarcoma, NOS	C71.9 : Cranial fossa, NOS	Myomatous neoplasms	1909	C71.9 : Cranial fossa, NOS	2773	Tumor	Regional		
+6891-FD-0463	Female	White	Undifferentiated sarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	Soft tissue tumors and sarcomas, NOS	7025	C40.0 : Long bones of upper limb, scapula and associated joints	7293	Tumor	Regional		
+6891-FD-0464	Male	White	Neuroblastoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Neuroepitheliomatous neoplasms	531	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	1300	Tumor	Metastatic		
+6891-FD-0465	Female	White	Pleuropulmonary blastoma	C38.4 : Pleura, NOS	Complex mixed and stromal neoplasms	1097	C38.4 : Pleura, NOS	1572	Tumor	Metastatic		
+6891-FD-0466	Female	White	Undifferentiated sarcoma	C71.3 : Parietal lobe	Soft tissue tumors and sarcomas, NOS	735	C71.3 : Parietal lobe	5956	Tumor	Metastatic		
+6891-FD-0467	Male	Black or African American	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	840	C71.1 : Frontal lobe	2464	Tumor	Metastatic		
+6891-FD-0468	Male	White	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	3458	C77.9 : Lymph node, NOS	3709	Tumor	Primary		
+6891-FD-0469	Female	White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	6130	C34.9 : Lung, NOS	8194	Tumor	Metastatic		
+6891-FD-0470	Male	White	Desmoplastic small round cell tumor	C15.9 : Esophagus, NOS;C20.9 : Rectum, NOS	Soft tissue tumors and sarcomas, NOS	6656	C15.9 : Esophagus, NOS	7399	Tumor	Metastatic		
+6891-FD-0471	Female	Unknown	Nephroblastoma, NOS	C74.9 : Adrenal gland, NOS	Complex mixed and stromal neoplasms	1325	C74.9 : Adrenal gland, NOS	1329	Tumor	Primary		
+6891-FD-0472	Male	White	Desmoplastic small round cell tumor	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	4357	C76.3 : Pelvis, NOS	4504	Tumor	Primary		
+6891-FD-0473	Female	White	Neuroblastoma, NOS	C71.4 : Occipital lobe;C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	963	C76.2 : Abdomen, NOS	963	Tumor	Primary		
+6891-FD-0474	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5976	C41.9 : Bone, NOS	5976	Tumor	Primary		
+6891-FD-0475	Male	Unknown	Osteosarcoma, NOS	C76.1 : Chest wall, NOS	Osseous and chondromatous neoplasms	6667	C76.1 : Chest wall, NOS	6667	Tumor	Primary		
+6891-FD-0476	Male	Asian	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4456	C41.9 : Bone, NOS	4456	Tumor	Primary		
+6891-FD-0477	Male	White	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	8569	C77.9 : Lymph node, NOS	9502	Tumor	Metastatic		
+6891-FD-0478	Male	Black or African American;Hispanic or Latino	Nephroblastoma, NOS	C65.9 : Renal pelvis	Complex mixed and stromal neoplasms	1511	C65.9 : Renal pelvis	1511	Tumor	Primary		
+6891-FD-0479	Male	White	Undifferentiated sarcoma	C76.5 : Lower limb, NOS	Soft tissue tumors and sarcomas, NOS	6066	C76.5 : Lower limb, NOS	6391	Tumor	Regional		
+6891-FD-0480	Female	Unknown;White	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	417	C71.1 : Frontal lobe	1735	Tumor	Metastatic		
+6891-FD-0481	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	1479	C69.9 : Eye, NOS	1485	Tumor	Primary		
+6891-FD-0482	Female	Asian	Ewing sarcoma	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	5174	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5272	Tumor	Primary		
+6891-FD-0483	Male	White	Embryonal rhabdomyosarcoma, NOS	C62.9 : Testis, NOS	Myomatous neoplasms	6266	C62.9 : Testis, NOS	6309	Tumor	Primary		
+6891-FD-0484	Male	Unknown	Neuroblastoma, NOS	C77.0 : Lymph nodes of head, face and neck	Neuroepitheliomatous neoplasms	316	C77.0 : Lymph nodes of head, face and neck	1170	Tumor	Metastatic		
+6891-FD-0485	Male	White	Neuroblastoma, NOS	C22.0 : Liver	Neuroepitheliomatous neoplasms	614	C22.0 : Liver	846	Tumor	Metastatic		
+6891-FD-0486	Male	Asian	Embryonal rhabdomyosarcoma, NOS	C76.1 : Thorax, NOS	Myomatous neoplasms	6366	C76.1 : Thorax, NOS	6898	Tumor	Metastatic		
+6891-FD-0487	Female	White	Osteosarcoma, NOS	C76.5 : Lower limb, NOS	Osseous and chondromatous neoplasms	3801	C76.5 : Lower limb, NOS	5212	Tumor	Metastatic		
+6891-FD-0488	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6004	C41.9 : Bone, NOS	6091	Tumor	Primary		
+6891-FD-0489	Male	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	3661	C34.9 : Lung, NOS	3898	Tumor	Metastatic		
+6891-FD-0490	Male	Black or African American	CIC-rearranged sarcoma	C76.0 : Head, face or neck, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	6719	C76.0 : Head, face or neck, NOS	6764	Tumor	Primary		
+6891-FD-0491	Male	Asian	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	2012	C49.3 : Connective, subcutaneous and other soft tissues of thorax	4614	Tumor	Metastatic		
+6891-FD-0492	Female	Unknown	Alveolar rhabdomyosarcoma	C76.3 : Perineum, NOS	Myomatous neoplasms	6446	C76.3 : Perineum, NOS	6450	Tumor	Primary		
+6891-FD-0493	Male	Unknown	Ewing sarcoma	C76.1 : Chest wall, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	6161	C76.1 : Chest wall, NOS	6260	Tumor	Primary		
+6891-FD-0494	Female	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	2000	C74.9 : Adrenal gland, NOS	2093	Tumor	Primary		
+6891-FD-0495	Male	Unknown	Neuroblastoma, NOS	C71.9 : Brain, NOS	Neuroepitheliomatous neoplasms	503	C71.9 : Brain, NOS	822	Tumor	Metastatic		
+6891-FD-0496	Male	Unknown	Malignant peripheral nerve sheath tumor, NOS	C34.1 : Upper lobe, lung	Nerve sheath tumors	3314	C34.1 : Upper lobe, lung	4205	Tumor	Metastatic		
+6891-FD-0497	Male	Unknown	Neuroblastoma, NOS	C76.1 : Chest wall, NOS	Neuroepitheliomatous neoplasms	2674	C76.1 : Chest wall, NOS	3033	Tumor	Metastatic		
+6891-FD-0498	Male	White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	3343	C34.9 : Lung, NOS	4829	Tumor	Metastatic		
+6891-FD-0499	Female	White	Ewing sarcoma	C41.9 : Bone, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	11184	C41.9 : Bone, NOS	13455	Tumor	Metastatic		
+6891-FD-0500	Male	American Indian or Alaska Native;Hispanic or Latino	Desmoplastic small round cell tumor	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	Soft tissue tumors and sarcomas, NOS	9407	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	9620	Tumor	Metastatic		
+6891-FD-0501	Female	White	Spindle cell sarcoma	C71.4 : Occipital lobe	Soft tissue tumors and sarcomas, NOS	600	C71.4 : Occipital lobe	770	Tumor	Metastatic		
+6891-FD-0502	Male	White	Ewing sarcoma	C40.2 : Tibia	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	4192	C40.2 : Tibia	4307	Tumor	Primary		
+6891-FD-0503	Male	Asian	Ependymoma, anaplastic	C76.2 : Abdomen, NOS	Gliomas	2195	C76.2 : Abdomen, NOS	3163	Tumor	Metastatic		
+6891-FD-0504	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9121	C41.9 : Bone, NOS	9216	Tumor	Primary		
+6891-FD-0505	Male	Asian	Synovial sarcoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Synovial-like neoplasms	10783	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	11763	Tumor	Metastatic		
+6891-FD-0506	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	6775	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	6923	Tumor	Primary		
+6891-FD-0507	Female	Unknown	Alveolar rhabdomyosarcoma	C71.9 : Brain, NOS	Myomatous neoplasms	1865	C71.9 : Brain, NOS	2322	Tumor	Metastatic		
+6891-FD-0508	Female	Hispanic or Latino;White	Nephroblastoma, NOS	C22.0 : Liver	Complex mixed and stromal neoplasms	2342	C22.0 : Liver	2726	Tumor	Metastatic		
+6891-FD-0509	Female	White	Neuroblastoma, NOS	C71.4 : Occipital lobe;C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	963	C71.4 : Occipital lobe	1225	Tumor	Metastatic		
+6891-FD-0510	Male	Asian	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5251	C41.9 : Bone, NOS	5251	Tumor	Primary		
+6891-FD-0511	Male	Black or African American	Sarcoma with BCOR genetic alterations	C40.2 : Tibia	Not Reported	6048	C40.2 : Tibia	6181	Tumor	Primary		
+6891-FD-0512	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C41.9 : Bone, NOS	4022	Tumor	Primary		
+6891-FD-0513	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6004	C41.9 : Bone, NOS	6004	Tumor	Primary		
+6891-FD-0514	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C41.9 : Bone, NOS	4106	Tumor	Primary		
+6891-FD-0515	Male	White	Ewing sarcoma	C38.4 : Pleura, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	15074	C38.4 : Pleura, NOS	15398	Tumor	Metastatic		
+6891-FD-0516	Male	White	Neuroblastoma, NOS	C64.9 : Kidney, NOS	Neuroepitheliomatous neoplasms	448	C64.9 : Kidney, NOS	545	Tumor	Primary		
+6891-FD-0517	Female	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C76.4 : Upper limb, NOS	Myomatous neoplasms	5256	C76.4 : Upper limb, NOS	5672	Tumor	Metastatic		
+6891-FD-0518	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	3781	C34.9 : Lung, NOS	5646	Tumor	Metastatic		
+6891-FD-0519	Male	Black or African American	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	8125	C77.9 : Lymph node, NOS	8296	Tumor	Metastatic		
+6891-FD-0520	Female	Unknown;White	Yolk sac tumor, NOS	C41.4 : Pelvic bones, sacrum, coccyx and associated joints	Germ cell neoplasms	687	C41.4 : Pelvic bones, sacrum, coccyx and associated joints	1853	Tumor	Regional		
+6891-FD-0521	Female	White	Alveolar rhabdomyosarcoma	C76.2 : Abdomen, NOS	Myomatous neoplasms	6397	C76.2 : Abdomen, NOS	7475	Tumor	Regional		
+6891-FD-0522	Female	Black or African American	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	824	C69.9 : Eye, NOS	826	Tumor	Primary		
+6891-FD-0523	Female	Unknown	Neuroblastoma, NOS	C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	1252	C76.2 : Abdomen, NOS	1840	Tumor	Regional		
+6891-FD-0524	Male	White	Desmoplastic small round cell tumor	C48.0 : Retroperitoneum	Soft tissue tumors and sarcomas, NOS	8441	C48.0 : Retroperitoneum	9792	Tumor	Metastatic		
+6891-FD-0525	Male	White	Desmoplastic small round cell tumor	C16.9 : Stomach, NOS	Soft tissue tumors and sarcomas, NOS	4604	C16.9 : Stomach, NOS	5281	Tumor	Regional		
+6891-FD-0526	Male	White	Alveolar rhabdomyosarcoma	C42.1 : Bone marrow	Myomatous neoplasms	6705	C42.1 : Bone marrow	7917	Tumor	Metastatic		
+6891-FD-0527	Female	White	Alveolar soft part sarcoma	C34.9 : Lung, NOS	Granular cell tumors and alveolar soft part sarcomas	17736	C34.9 : Lung, NOS	19904	Tumor	Metastatic		
+6891-FD-0528	Female	Unknown;White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	2176	C34.9 : Lung, NOS	8710	Tumor	Metastatic		
+6891-FD-0529	Female	Hispanic or Latino;White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	3625	C41.9 : Bone, NOS	3710	Tumor	Primary		
+6891-FD-0530	Male	White	Sarcoma with BCOR genetic alterations	C41.9 : Bone, NOS	Not Reported	3075	C41.9 : Bone, NOS	3075	Tumor	Primary		
+6891-FD-0531	Male	Asian	Germinoma	C71.4 : Occipital lobe	Germ cell neoplasms;Germ cell tumors	6714	C71.4 : Occipital lobe	6794	Tumor	Metastatic		
+6891-FD-0532	Male	White	Embryonal rhabdomyosarcoma, NOS	C76.3 : Pelvis, NOS	Myomatous neoplasms	1857	C76.3 : Pelvis, NOS	2375	Tumor	Regional		
+6891-FD-0533	Male	White	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	1302	C49.3 : Connective, subcutaneous and other soft tissues of thorax	1640	Tumor	Regional		
+6891-FD-0534	Male	White	Desmoplastic small round cell tumor	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	15417	C76.3 : Pelvis, NOS	15557	Tumor	Primary		
+6891-FD-0535	Female	White	Teratoma with malignant transformation	C76.2 : Abdomen, NOS	Not Reported	2771	C76.2 : Abdomen, NOS	3018	Tumor	Metastatic		
+6891-FD-0536	Male	Unknown	Neuroblastoma, NOS	C76.3 : Pelvis, NOS	Neuroepitheliomatous neoplasms	1063	C76.3 : Pelvis, NOS	2017	Tumor	Regional		
+6891-FD-0537	Male	Asian	Osteosarcoma, NOS	C80 : UNKNOWN PRIMARY SITE	Osseous and chondromatous neoplasms	6448	C80 : UNKNOWN PRIMARY SITE	7366	Tumor	Metastatic		
+6891-FD-0538	Female	Black or African American;Hispanic or Latino	CIC-rearranged sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	7976	C34.9 : Lung, NOS	8838	Tumor	Regional		
+6891-FD-0539	Male	White	Burkitt lymphoma, NOS	C41.1 : Mandible	Hodgkin and non-Hodgkin lymphomas	4965	C41.1 : Mandible	7743	Tumor	Metastatic		
+6891-FD-0540	Male	Asian	Ewing sarcoma	C76.3 : Pelvis, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7183	C76.3 : Pelvis, NOS	7183	Tumor	Primary		
+6891-FD-0541	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	5906	C34.9 : Lung, NOS	6056	Tumor	Metastatic		
+6891-FD-0542	Male	Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	838	C69.9 : Eye, NOS	1461	Tumor	Regional		
+6891-FD-0543	Male	Unknown;White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5407	C41.9 : Bone, NOS	5407	Tumor	Primary		
+6891-FD-0544	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	825	C69.9 : Eye, NOS	831	Tumor	Primary		
+6891-FD-0545	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C34.9 : Lung, NOS	4288	Tumor	Metastatic		
+6891-FD-0546	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	794	C74.9 : Adrenal gland, NOS	871	Tumor	Primary		
+6891-FD-0547	Male	Asian;Unknown	Olfactory neuroblastoma	C22.0 : Liver	Neuroepitheliomatous neoplasms	3799	C22.0 : Liver	4264	Tumor	Metastatic		
+6891-FD-0548	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	9823	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	10327	Tumor	Primary		
+6891-FD-0549	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	306	C69.9 : Eye, NOS	318	Tumor	Primary		
+6891-FD-0550	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	4833	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5056	Tumor	Primary		
+6891-FD-0551	Male	Asian	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	613	C69.9 : Eye, NOS	1021	Tumor	Primary		
+6891-FD-0552	Male	Asian	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5251	C41.9 : Bone, NOS	5346	Tumor	Primary		
+6891-FD-0553	Female	White	Embryonal rhabdomyosarcoma, NOS	C06.0 : Cheek mucosa	Myomatous neoplasms	2548	C06.0 : Cheek mucosa	2555	Tumor	Primary		
+6891-FD-0554	Male	Unknown	Squamous cell carcinoma, large cell, nonkeratinizing, NOS	C76.1 : Chest wall, NOS	Squamous cell neoplasms	5818	C76.1 : Chest wall, NOS	5995	Tumor	Metastatic		
+6891-FD-0555	Male	White	Neuroblastoma, NOS	C41.1 : Mandible	Neuroepitheliomatous neoplasms	3277	C41.1 : Mandible	4997	Tumor	Metastatic		
+6891-FD-0556	Female	Unknown;White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	2176	C34.9 : Lung, NOS	9200	Tumor	Metastatic		
+6891-FD-0557	Female	White	Malignant peripheral nerve sheath tumor, NOS	C76.5 : Lower limb, NOS	Nerve sheath tumors	7392	C76.5 : Lower limb, NOS	7392	Tumor	Primary		
+6891-FD-0558	Male	Unknown	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	1781	C64.9 : Kidney, NOS	1868	Tumor	Primary		
+6891-FD-0559	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6396	C41.9 : Bone, NOS	6483	Tumor	Primary		
+6891-FD-0560	Male	Asian	Desmoplastic small round cell tumor	C80 : UNKNOWN PRIMARY SITE	Soft tissue tumors and sarcomas, NOS	11587	C80 : UNKNOWN PRIMARY SITE	12049	Tumor	Primary		
+6891-FD-0561	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	778	C69.9 : Eye, NOS	809	Tumor	Primary		
+6891-FD-0562	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4459	C41.9 : Bone, NOS	4593	Tumor	Primary		
+6891-FD-0563	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	1227	C69.9 : Eye, NOS	1239	Tumor	Primary		
+6891-FD-0564	Female	White	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	490	C64.9 : Kidney, NOS	540	Tumor	Primary		
+6891-FD-0565	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	573	C69.9 : Eye, NOS	592	Tumor	Primary		
+6891-FD-0566	Female	Unknown	Telangiectatic osteosarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	Osseous and chondromatous neoplasms	6052	C40.0 : Long bones of upper limb, scapula and associated joints	6150	Tumor	Primary		
+6891-FD-0567	Male	Black or African American;Hispanic or Latino	Desmoplastic small round cell tumor	C38.0 : Heart	Soft tissue tumors and sarcomas, NOS	5481	C38.0 : Heart	5803	Tumor	Primary		
+6891-FD-0571	Male	White	Epithelioid sarcoma, NOS	C76.3 : Perineum, NOS	Soft tissue tumors and sarcomas, NOS	5092	C76.3 : Perineum, NOS	5565	Tumor	Regional		
+6891-FD-0571_FP	Male	White	Epithelioid sarcoma, NOS	C76.3 : Perineum, NOS	Soft tissue tumors and sarcomas, NOS	5092	C76.3 : Perineum, NOS	5565	Tumor	Regional		
+6891-FD-0572	Male	Hispanic or Latino;Unknown	Chondroblastic osteosarcoma	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4977	C41.9 : Bone, NOS	4977	Tumor	Primary		
+6891-FD-0572_FP	Male	Hispanic or Latino;Unknown	Chondroblastic osteosarcoma	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4977	C41.9 : Bone, NOS	4977	Tumor	Primary		
+6891-FD-0573	Male	Unknown	Osteosarcoma, NOS	C76.1 : Chest wall, NOS	Osseous and chondromatous neoplasms	6667	C76.1 : Chest wall, NOS	6667	Tumor	Primary		
+6891-FD-0573_FP	Male	Unknown	Osteosarcoma, NOS	C76.1 : Chest wall, NOS	Osseous and chondromatous neoplasms	6667	C76.1 : Chest wall, NOS	6667	Tumor	Primary		
+6891-FD-0577	Male	Hispanic or Latino;Unknown	Chondroblastic osteosarcoma	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4977	C41.9 : Bone, NOS	4977	Tumor	Primary		
+6891-FD-0578	Male	White	Epithelioid sarcoma, NOS	C76.3 : Perineum, NOS	Soft tissue tumors and sarcomas, NOS	5092	C76.3 : Perineum, NOS	5565	Tumor	Regional		
+6891-FD-0579	Male	Black or African American	CIC-rearranged sarcoma	C80 : UNKNOWN PRIMARY SITE	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	93	C80 : UNKNOWN PRIMARY SITE	294	Tumor	Metastatic		
+6891-FD-0580	Male	White	Undifferentiated sarcoma	C76.5 : Lower limb, NOS	Soft tissue tumors and sarcomas, NOS	6066	C76.5 : Lower limb, NOS	6391	Tumor	Regional		
+6891-FD-0581	Female	White	Malignant peripheral nerve sheath tumor, NOS	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	Nerve sheath tumors	10036	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	10773	Tumor	Metastatic		
+6891-FD-0582	Male	White	Embryonal rhabdomyosarcoma, NOS	C62.9 : Testis, NOS	Myomatous neoplasms	6266	C62.9 : Testis, NOS	6309	Tumor	Primary		
+6891-FD-0583	Male	Asian	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	2012	C49.3 : Connective, subcutaneous and other soft tissues of thorax	4614	Tumor	Metastatic		
+6891-FD-0584	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6004	C41.9 : Bone, NOS	6004	Tumor	Primary		
+6891-FD-0585	Female	White	Ewing sarcoma	C41.9 : Bone, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	11184	C41.9 : Bone, NOS	13455	Tumor	Metastatic		
+MSKPED-0001-X1	Female	White	Carcinoma, NOS	C77.0 : Lymph nodes of head, face and neck;C77.9 : Lymph node, NOS	Epithelial neoplasms, NOS	1124	C77.0 : Lymph nodes of head, face and neck	4417	Tumor	Metastatic	Carcinoma, NOS	Epithelial neoplasms, NOS
+MSKPED-0001-X2	Female	White	Carcinoma, NOS	C77.0 : Lymph nodes of head, face and neck;C77.9 : Lymph node, NOS	Epithelial neoplasms, NOS	1124	C77.9 : Lymph node, NOS	4487	Tumor	Metastatic	Carcinoma, NOS	Epithelial neoplasms, NOS
+MSKPED-0002-X1	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	407	C74.9 : Adrenal gland, NOS	509	Tumor	Primary	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0003-X1	Female	White	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	2040	C71.1 : Frontal lobe	2458	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0004-X1	Male	White	Alveolar rhabdomyosarcoma	C76.2 : Abdomen, NOS	Myomatous neoplasms	6830	C76.2 : Abdomen, NOS	7086	Tumor	Metastatic	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0005-X1	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6214	C41.9 : Bone, NOS	6576	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0006-X1	Male	Asian	Retinoblastoma, NOS	C77.9 : Lymph node, NOS;C48.0 : Retroperitoneum	Neuroepitheliomatous neoplasms	268	C48.0 : Retroperitoneum	926	Tumor	Metastatic	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0006-X2	Male	Asian	Retinoblastoma, NOS	C77.9 : Lymph node, NOS;C48.0 : Retroperitoneum	Neuroepitheliomatous neoplasms	268	C77.9 : Lymph node, NOS	1216	Tumor	Metastatic	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0007-X1	Female	White	Rhabdoid tumor, NOS	C76.2 : Abdomen, NOS	Complex mixed and stromal neoplasms	6024	C76.2 : Abdomen, NOS	6112	Tumor	Primary	Rhabdoid tumor, NOS	Complex mixed and stromal neoplasms
+MSKPED-0008-X1	Male	Black or African American;Hispanic or Latino	Hemangiosarcoma	C80 : UNKNOWN PRIMARY SITE	Blood vessel tumors	4774	C80 : UNKNOWN PRIMARY SITE	5178	Tumor	Metastatic	Hemangiosarcoma	Blood vessel tumors
+MSKPED-0009-X1	Male	Hispanic or Latino;White	Diffuse large B-cell lymphoma, NOS	C77.0 : Lymph nodes of head, face and neck	Hodgkin and non-Hodgkin lymphomas	6426	C77.0 : Lymph nodes of head, face and neck	6804	Tumor	Metastatic	Diffuse large B-cell lymphoma, NOS	Hodgkin and non-Hodgkin lymphomas
+MSKPED-0010-X1	Male	White	Hepatoblastoma, NOS	C22.0 : Liver;C34.9 : Lung, NOS	Complex mixed and stromal neoplasms	644	C22.0 : Liver	938	Tumor	Regional	Hepatoblastoma, NOS	Complex mixed and stromal neoplasms
+MSKPED-0010-X2	Male	White	Hepatoblastoma, NOS	C22.0 : Liver;C34.9 : Lung, NOS	Complex mixed and stromal neoplasms	644	C34.9 : Lung, NOS	1227	Tumor	Metastatic	Hepatoblastoma, NOS	Complex mixed and stromal neoplasms
+MSKPED-0011-X1	Male	White	Desmoplastic small round cell tumor	C15.9 : Esophagus, NOS;C20.9 : Rectum, NOS	Soft tissue tumors and sarcomas, NOS	6656	C20.9 : Rectum, NOS	6819	Tumor	Metastatic	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0011-X3	Male	White	Desmoplastic small round cell tumor	C15.9 : Esophagus, NOS;C20.9 : Rectum, NOS	Soft tissue tumors and sarcomas, NOS	6656	C15.9 : Esophagus, NOS	7399	Tumor	Metastatic	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0012-X1	Male	White	Epithelioid sarcoma, NOS	C76.3 : Perineum, NOS	Soft tissue tumors and sarcomas, NOS	5092	C76.3 : Perineum, NOS	5565	Tumor	Regional	Epithelioid sarcoma, NOS	Soft tissue tumors and sarcomas, NOS
+MSKPED-0013-X1	Male	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.4 : Upper limb, NOS	Nerve sheath tumors	5722	C76.4 : Upper limb, NOS	5722	Tumor	Primary	Malignant peripheral nerve sheath tumor, NOS	Nerve sheath tumors
+MSKPED-0014-X1	Female	White	Leiomyosarcoma, NOS	C34.3 : Lower lobe, lung	Myomatous neoplasms	7752	C34.3 : Lower lobe, lung	9373	Tumor	Metastatic	Leiomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0015-X1	Male	Asian	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4130	C34.9 : Lung, NOS	5099	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0016-X1	Male	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	6392	C34.9 : Lung, NOS	7125	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0017-X1	Male	Black or African American	CIC-rearranged sarcoma	C80 : UNKNOWN PRIMARY SITE	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	93	C80 : UNKNOWN PRIMARY SITE	294	Tumor	Metastatic	CIC-rearranged sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation
+MSKPED-0018-X1	Female	White	Ewing sarcoma	C41.9 : Bone, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	8985	C41.9 : Bone, NOS	9128	Tumor	Primary	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0019-X1	Female	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.1 : Chest wall, NOS	Nerve sheath tumors	2581	C76.1 : Chest wall, NOS	2610	Tumor	Primary	Malignant peripheral nerve sheath tumor, NOS	Nerve sheath tumors
+MSKPED-0020-X1	Female	Black or African American	Embryonal rhabdomyosarcoma, NOS	C52.9 : Vagina, NOS	Myomatous neoplasms	875	C52.9 : Vagina, NOS	1009	Tumor	Primary	Embryonal rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0021-X1	Male	White	Mesenchymal chondrosarcoma	C41.2 : Vertebral column	Chondro-osseous tumors;CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Osseous and chondromatous neoplasms	9062	C41.2 : Vertebral column	10600	Tumor	Metastatic	Mesenchymal chondrosarcoma	Chondro-osseous tumors;CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Osseous and chondromatous neoplasms
+MSKPED-0022-X1	Male	White	Desmoplastic small round cell tumor	C22.0 : Liver	Soft tissue tumors and sarcomas, NOS	4814	C22.0 : Liver	5759	Tumor	Metastatic	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0023-X1	Female	White	Embryonal rhabdomyosarcoma, NOS	C11.9 : Nasopharynx, NOS	Myomatous neoplasms	1778	C11.9 : Nasopharynx, NOS	2527	Tumor	Regional	Embryonal rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0024-X1	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4402	C34.9 : Lung, NOS	9968	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0025-X1	Male	White	Nephroblastoma, NOS	C26.0 : Intestinal tract, NOS	Complex mixed and stromal neoplasms	1397	C26.0 : Intestinal tract, NOS	2541	Tumor	Metastatic	Nephroblastoma, NOS	Complex mixed and stromal neoplasms
+MSKPED-0026-X1	Male	Hispanic or Latino;Unknown	Chondroblastic osteosarcoma	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4977	C41.9 : Bone, NOS	4977	Tumor	Primary	Chondroblastic osteosarcoma	Osseous and chondromatous neoplasms
+MSKPED-0026-X2	Male	Hispanic or Latino;Unknown	Chondroblastic osteosarcoma	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4977	C34.9 : Lung, NOS	5485	Tumor	Metastatic	Chondroblastic osteosarcoma	Osseous and chondromatous neoplasms
+MSKPED-0027-X1	Male	Black or African American;Hispanic or Latino	Osteosarcoma, NOS	C41.0 : Bones of skull and face and associated joints	Osseous and chondromatous neoplasms	6923	C41.0 : Bones of skull and face and associated joints	6987	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0028-X1	Female	White	Embryonal rhabdomyosarcoma, NOS	C18.9 : Colon, NOS	Myomatous neoplasms	1751	C18.9 : Colon, NOS	1944	Tumor	Primary	Embryonal rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0029-X1	Female	White	Embryonal rhabdomyosarcoma, NOS	C77.9 : Lymph node, NOS	Myomatous neoplasms	1836	C77.9 : Lymph node, NOS	1941	Tumor	Metastatic	Embryonal rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0030-X1	Male	White	Hepatoblastoma, NOS	C34.3 : Lower lobe, lung	Complex mixed and stromal neoplasms	669	C34.3 : Lower lobe, lung	1114	Tumor	Metastatic	Hepatoblastoma, NOS	Complex mixed and stromal neoplasms
+MSKPED-0031-X1	Female	White	Rhabdomyosarcoma, NOS	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Myomatous neoplasms	2562	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	3045	Tumor	Metastatic	Rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0032-X2	Male	White	Desmoplastic small round cell tumor	C22.0 : Liver	Soft tissue tumors and sarcomas, NOS	5922	C22.0 : Liver	6067	Tumor	Primary	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0033-X1	Male	White	Nephroblastoma, NOS	C34.3 : Lower lobe, lung	Complex mixed and stromal neoplasms	2730	C34.3 : Lower lobe, lung	8359	Tumor	Metastatic	Nephroblastoma, NOS	Complex mixed and stromal neoplasms
+MSKPED-0034-X1	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	858	C74.9 : Adrenal gland, NOS	983	Tumor	Primary	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0035-X1	Male	White	Neuroblastoma, NOS	C41.0 : Bones of skull and face and associated joints	Neuroepitheliomatous neoplasms	3363	C41.0 : Bones of skull and face and associated joints	4560	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0036-X1	Female	Unknown	Secretory carcinoma	C76.1 : Chest wall, NOS	Ductal and lobular neoplasms	3364	C76.1 : Chest wall, NOS	5614	Tumor	Regional	Secretory carcinoma	Ductal and lobular neoplasms
+MSKPED-0037-X1	Male	White	Neuroblastoma, NOS	C77.9 : Lymph node, NOS	Neuroepitheliomatous neoplasms	470	C77.9 : Lymph node, NOS	1351	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0038-X1	Female	Asian	Fibroblastic osteosarcoma	C41 : BONES, JOINTS AND ARTICULAR CARTILAGE OF OTHER AND UNSPECIFIED SITES	Osseous and chondromatous neoplasms	3561	C41 : BONES, JOINTS AND ARTICULAR CARTILAGE OF OTHER AND UNSPECIFIED SITES	4586	Tumor	Metastatic	Fibroblastic osteosarcoma	Osseous and chondromatous neoplasms
+MSKPED-0039-X1	Female	White	Undifferentiated sarcoma	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	3874	C76.3 : Pelvis, NOS	4638	Tumor	Regional	Undifferentiated sarcoma	Soft tissue tumors and sarcomas, NOS
+MSKPED-0040-X1	Male	White	Synovial sarcoma, NOS	C34.3 : Lower lobe, lung	Synovial-like neoplasms	10498	C34.3 : Lower lobe, lung	12389	Tumor	Metastatic	Synovial sarcoma, NOS	Synovial-like neoplasms
+MSKPED-0041-X1	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9402	C41.9 : Bone, NOS	9420	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0041-X2	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9402	C41.9 : Bone, NOS	9544	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0042-X2	Female	White	Neuroblastoma, NOS	C15.9 : Esophagus, NOS	Neuroepitheliomatous neoplasms	1035	C15.9 : Esophagus, NOS	1565	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0043-X2	Male	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C38.2 : Posterior mediastinum	Myomatous neoplasms	1816	C38.2 : Posterior mediastinum	3424	Tumor	Metastatic	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0044-X1	Male	Hispanic or Latino;White	Osteosarcoma, NOS	C34.1 : Upper lobe, lung	Osseous and chondromatous neoplasms	6587	C34.1 : Upper lobe, lung	7104	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0045-X1	Female	Unknown;White	Chondroblastic osteosarcoma	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4201	C34.9 : Lung, NOS	5093	Tumor	Metastatic	Chondroblastic osteosarcoma	Osseous and chondromatous neoplasms
+MSKPED-0046-X1	Male	Asian	Fibroblastic osteosarcoma	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	14062	C34.9 : Lung, NOS	15323	Tumor	Metastatic	Fibroblastic osteosarcoma	Osseous and chondromatous neoplasms
+MSKPED-0047-X1	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4073	C41.9 : Bone, NOS	4073	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0048-X1	Male	Unknown	Osteosarcoma, NOS	C76.5 : Lower limb, NOS	Osseous and chondromatous neoplasms	5920	C76.5 : Lower limb, NOS	5920	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0049-X1	Female	White	Alveolar rhabdomyosarcoma	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	Myomatous neoplasms	324	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	443	Tumor	Primary	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0050-X1	Female	White	Osteosarcoma, NOS	C04.8 : Overlapping lesion of floor of mouth	Osseous and chondromatous neoplasms	8198	C04.8 : Overlapping lesion of floor of mouth	8272	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0051-X1	Female	Black or African American	Teratoma with malignant transformation	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Not Reported	3736	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5207	Tumor	Regional	Teratoma with malignant transformation	Not Reported
+MSKPED-0052-X1	Male	White	Undifferentiated sarcoma	C76.5 : Lower limb, NOS	Soft tissue tumors and sarcomas, NOS	6066	C76.5 : Lower limb, NOS	6087	Tumor	Primary	Undifferentiated sarcoma	Soft tissue tumors and sarcomas, NOS
+MSKPED-0052-X7	Male	White	Undifferentiated sarcoma	C76.5 : Lower limb, NOS	Soft tissue tumors and sarcomas, NOS	6066	C76.5 : Lower limb, NOS	6391	Tumor	Regional	Undifferentiated sarcoma	Soft tissue tumors and sarcomas, NOS
+MSKPED-0053-X1	Male	White	Solitary fibrous tumor, NOS	C76.3 : Pelvis, NOS	Fibromatous neoplasms	12606	C76.3 : Pelvis, NOS	14231	Tumor	Metastatic	Solitary fibrous tumor, NOS	Fibromatous neoplasms
+MSKPED-0054-X1	Male	White	Osteosarcoma, NOS	C76.3 : Pelvis, NOS	Osseous and chondromatous neoplasms	5710	C76.3 : Pelvis, NOS	5772	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0055-X1	Male	Black or African American	Malignant peripheral nerve sheath tumor, NOS	C76.5 : Lower limb, NOS	Nerve sheath tumors	10041	C76.5 : Lower limb, NOS	10057	Tumor	Primary	Malignant peripheral nerve sheath tumor, NOS	Nerve sheath tumors
+MSKPED-0056-X2	Male	Unknown	Desmoplastic small round cell tumor	C80 : UNKNOWN PRIMARY SITE	Soft tissue tumors and sarcomas, NOS	10654	C80 : UNKNOWN PRIMARY SITE	10799	Tumor	Primary	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0057-X1	Male	Hispanic or Latino;White	Neoplasm, malignant	C22.0 : Liver	Neoplasms, NOS	6624	C22.0 : Liver	7197	Tumor	Metastatic	Neoplasm, malignant	Neoplasms, NOS
+MSKPED-0058-X1	Male	White	Neuroblastoma, NOS	C40.9 : Bone of limb, NOS	Neuroepitheliomatous neoplasms	1188	C40.9 : Bone of limb, NOS	2680	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0059-X1	Male	White	Chondroblastic osteosarcoma	C76.5 : Lower limb, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5828	C76.5 : Lower limb, NOS	5828	Tumor	Primary	Chondroblastic osteosarcoma	Osseous and chondromatous neoplasms
+MSKPED-0059-X2	Male	White	Chondroblastic osteosarcoma	C76.5 : Lower limb, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5828	C41.9 : Bone, NOS	5916	Tumor	Primary	Chondroblastic osteosarcoma	Osseous and chondromatous neoplasms
+MSKPED-0060-X1	Female	White	Alveolar rhabdomyosarcoma	C56.9 : Ovary	Myomatous neoplasms	3689	C56.9 : Ovary	4570	Tumor	Metastatic	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0061-X1	Male	Asian	Ependymoma, anaplastic	C76.2 : Abdomen, NOS	Gliomas	2195	C76.2 : Abdomen, NOS	3163	Tumor	Metastatic	Ependymoma, anaplastic	Gliomas
+MSKPED-0062-X1	Female	Unknown	Nephroblastoma, NOS	C74.9 : Adrenal gland, NOS	Complex mixed and stromal neoplasms	1325	C74.9 : Adrenal gland, NOS	1329	Tumor	Primary	Nephroblastoma, NOS	Complex mixed and stromal neoplasms
+MSKPED-0063-X1	Female	White	Undifferentiated sarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	Soft tissue tumors and sarcomas, NOS	7025	C40.0 : Long bones of upper limb, scapula and associated joints	7293	Tumor	Regional	Undifferentiated sarcoma	Soft tissue tumors and sarcomas, NOS
+MSKPED-0064-X1	Male	White	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	8569	C77.9 : Lymph node, NOS	9502	Tumor	Metastatic	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0065-X1	Male	White	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	817	C49.3 : Connective, subcutaneous and other soft tissues of thorax	2873	Tumor	Regional	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0066-X1	Male	Asian	Synovial sarcoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Synovial-like neoplasms	10783	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	11763	Tumor	Metastatic	Synovial sarcoma, NOS	Synovial-like neoplasms
+MSKPED-0067-X1	Male	Black or African American	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	8125	C77.9 : Lymph node, NOS	8296	Tumor	Metastatic	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0068-X1	Male	Black or African American	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	840	C71.1 : Frontal lobe	2464	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0070-X1	Female	White	Malignant peripheral nerve sheath tumor, NOS	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	Nerve sheath tumors	10036	C49.6 : Connective, subcutaneous and other soft tissues of trunk, NOS	10773	Tumor	Metastatic	Malignant peripheral nerve sheath tumor, NOS	Nerve sheath tumors
+MSKPED-0071-X1	Female	White	Alveolar rhabdomyosarcoma	C76.5 : Foot, NOS	Myomatous neoplasms	2952	C76.5 : Foot, NOS	4173	Tumor	Regional	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0072-X1	Male	Unknown	Osteosarcoma, NOS	C76.1 : Chest wall, NOS	Osseous and chondromatous neoplasms	6667	C76.1 : Chest wall, NOS	6667	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0073-X1	Female	Asian	Ewing sarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	10291	C40.0 : Long bones of upper limb, scapula and associated joints	10388	Tumor	Primary	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0074-X1	Female	Hispanic or Latino;White	Nephroblastoma, NOS	C22.0 : Liver	Complex mixed and stromal neoplasms	2342	C22.0 : Liver	2726	Tumor	Metastatic	Nephroblastoma, NOS	Complex mixed and stromal neoplasms
+MSKPED-0075-X1	Female	White	Undifferentiated sarcoma	C71.3 : Parietal lobe	Soft tissue tumors and sarcomas, NOS	735	C71.3 : Parietal lobe	5956	Tumor	Metastatic	Undifferentiated sarcoma	Soft tissue tumors and sarcomas, NOS
+MSKPED-0076-X1	Male	White	Desmoplastic small round cell tumor	C16.9 : Stomach, NOS	Soft tissue tumors and sarcomas, NOS	4604	C16.9 : Stomach, NOS	5281	Tumor	Regional	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0077-X1	Male	White	Ewing sarcoma	C71.4 : Occipital lobe	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7195	C71.4 : Occipital lobe	11750	Tumor	Metastatic	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0078-X1	Male	Hispanic or Latino;White	Ewing sarcoma	C71.2 : Temporal lobe	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	12696	C71.2 : Temporal lobe	13280	Tumor	Metastatic	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0079-X1	Male	Asian	Osteosarcoma, NOS	C34.3 : Lower lobe, lung	Osseous and chondromatous neoplasms	4184	C34.3 : Lower lobe, lung	4782	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0080-X1	Female	White	Pleuropulmonary blastoma	C38.4 : Pleura, NOS	Complex mixed and stromal neoplasms	1097	C38.4 : Pleura, NOS	1572	Tumor	Metastatic	Pleuropulmonary blastoma	Complex mixed and stromal neoplasms
+MSKPED-0081-X1	Female	White	Alveolar soft part sarcoma	C34.9 : Lung, NOS	Granular cell tumors and alveolar soft part sarcomas	17736	C34.9 : Lung, NOS	19904	Tumor	Metastatic	Alveolar soft part sarcoma	Granular cell tumors and alveolar soft part sarcomas
+MSKPED-0082-X1	Male	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C76.5 : Lower limb, NOS	Myomatous neoplasms	2462	C76.5 : Lower limb, NOS	2700	Tumor	Metastatic	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0083-X1	Male	White	Desmoplastic small round cell tumor	C77.9 : Lymph node, NOS	Soft tissue tumors and sarcomas, NOS	3458	C77.9 : Lymph node, NOS	3709	Tumor	Primary	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0084-X1	Male	Unknown	Neuroblastoma, NOS	C76.1 : Chest wall, NOS	Neuroepitheliomatous neoplasms	2674	C76.1 : Chest wall, NOS	3033	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0085-X1	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5732	C41.9 : Bone, NOS	5833	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0086-X1	Male	White	Rhabdoid tumor, NOS	C80 : UNKNOWN PRIMARY SITE	Complex mixed and stromal neoplasms	361	C80 : UNKNOWN PRIMARY SITE	361	Tumor	Metastatic	Rhabdoid tumor, NOS	Complex mixed and stromal neoplasms
+MSKPED-0087-X1	Male	White	Embryonal rhabdomyosarcoma, NOS	C71.9 : Cranial fossa, NOS	Myomatous neoplasms	1909	C71.9 : Cranial fossa, NOS	2773	Tumor	Regional	Embryonal rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0088-X1	Female	White	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	1653	C64.9 : Kidney, NOS	1655	Tumor	Primary	Nephroblastoma, NOS	Complex mixed and stromal neoplasms
+MSKPED-0089-X1	Male	White	Embryonal rhabdomyosarcoma, NOS	C62.9 : Testis, NOS	Myomatous neoplasms	6266	C62.9 : Testis, NOS	6309	Tumor	Primary	Embryonal rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0090-X1	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	6775	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	6923	Tumor	Primary	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0091-X1	Male	White	Desmoplastic small round cell tumor	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	4357	C76.3 : Pelvis, NOS	4504	Tumor	Primary	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0092-X1	Female	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	2000	C74.9 : Adrenal gland, NOS	2093	Tumor	Primary	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0093-X1	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5976	C41.9 : Bone, NOS	5976	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0094-X1	Male	White	Neuroblastoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Neuroepitheliomatous neoplasms	531	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	1300	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0095-X1	Male	Hispanic or Latino;White	CNS embryonal tumor, NOS	C71.7 : Brain stem	Gliomas	6632	C71.7 : Brain stem	6632	Tumor	Primary	CNS embryonal tumor, NOS	Gliomas
+MSKPED-0096-X1	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	4823	C34.9 : Lung, NOS	5460	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0097-X1	Male	Unknown	Neuroblastoma, NOS	C77.0 : Lymph nodes of head, face and neck	Neuroepitheliomatous neoplasms	316	C77.0 : Lymph nodes of head, face and neck	1170	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0098-X1	Male	Black or African American	Mature T-cell lymphoma, NOS	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	Mature T- and NK-cell lymphomas	5019	C49.1 : Connective, subcutaneous and other soft tissues of upper limb and shoulder	5594	Tumor	Primary	Mature T-cell lymphoma, NOS	Mature T- and NK-cell lymphomas
+MSKPED-0099-X1	Male	Black or African American;Hispanic or Latino	Nephroblastoma, NOS	C65.9 : Renal pelvis	Complex mixed and stromal neoplasms	1511	C65.9 : Renal pelvis	1511	Tumor	Primary	Nephroblastoma, NOS	Complex mixed and stromal neoplasms
+MSKPED-0100-X1	Male	Unknown	Malignant peripheral nerve sheath tumor, NOS	C34.1 : Upper lobe, lung	Nerve sheath tumors	3314	C34.1 : Upper lobe, lung	4205	Tumor	Metastatic	Malignant peripheral nerve sheath tumor, NOS	Nerve sheath tumors
+MSKPED-0101-X1	Male	Asian	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	2012	C49.3 : Connective, subcutaneous and other soft tissues of thorax	4614	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0102-X1	Male	Black or African American	Sarcoma with BCOR genetic alterations	C40.2 : Tibia	Not Reported	6048	C40.2 : Tibia	6181	Tumor	Primary	Sarcoma with BCOR genetic alterations	Not Reported
+MSKPED-0103-X1	Male	Asian	Embryonal rhabdomyosarcoma, NOS	C76.1 : Thorax, NOS	Myomatous neoplasms	6366	C76.1 : Thorax, NOS	6898	Tumor	Metastatic	Embryonal rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0104-X1	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	1479	C69.9 : Eye, NOS	1485	Tumor	Primary	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0105-X1	Female	Unknown;White	Neuroblastoma, NOS	C71.1 : Frontal lobe	Neuroepitheliomatous neoplasms	417	C71.1 : Frontal lobe	1735	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0106-X1	Female	White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	6130	C34.9 : Lung, NOS	8194	Tumor	Metastatic	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0107-X1	Male	White	Neuroblastoma, NOS	C22.0 : Liver	Neuroepitheliomatous neoplasms	614	C22.0 : Liver	846	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0108-X1	Female	White	Osteosarcoma, NOS	C76.5 : Lower limb, NOS	Osseous and chondromatous neoplasms	3801	C76.5 : Lower limb, NOS	5212	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0109-X1	Male	Asian	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4456	C41.9 : Bone, NOS	4456	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0110-X1	Female	Asian	Ewing sarcoma	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	5174	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5272	Tumor	Primary	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0111-X1	Female	Unknown	Alveolar rhabdomyosarcoma	C76.3 : Perineum, NOS	Myomatous neoplasms	6446	C76.3 : Perineum, NOS	6450	Tumor	Primary	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0112-X1	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6004	C41.9 : Bone, NOS	6091	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0112-X2	Female	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6004	C41.9 : Bone, NOS	6004	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0113-X1	Male	Unknown	Neuroblastoma, NOS	C71.9 : Brain, NOS	Neuroepitheliomatous neoplasms	503	C71.9 : Brain, NOS	822	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0114-X1	Male	White	Desmoplastic small round cell tumor	C76.3 : Pelvis, NOS	Soft tissue tumors and sarcomas, NOS	15417	C76.3 : Pelvis, NOS	15557	Tumor	Primary	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0115-X1	Male	White	Desmoplastic small round cell tumor	C48.0 : Retroperitoneum	Soft tissue tumors and sarcomas, NOS	8441	C48.0 : Retroperitoneum	9792	Tumor	Metastatic	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0116-X1	Female	White	Neuroblastoma, NOS	C71.4 : Occipital lobe;C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	963	C76.2 : Abdomen, NOS	963	Tumor	Primary	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0116-X2	Female	White	Neuroblastoma, NOS	C71.4 : Occipital lobe;C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	963	C71.4 : Occipital lobe	1225	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0117-X1	Male	White	Sarcoma with BCOR genetic alterations	C41.9 : Bone, NOS	Not Reported	3075	C41.9 : Bone, NOS	3075	Tumor	Primary	Sarcoma with BCOR genetic alterations	Not Reported
+MSKPED-0118-X1	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	9823	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	10327	Tumor	Primary	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0119-X1	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	9121	C41.9 : Bone, NOS	9216	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0120-X1	Male	White	Ewing sarcoma	C40.2 : Tibia	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	4192	C40.2 : Tibia	4307	Tumor	Primary	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0121-X1	Male	White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	3343	C34.9 : Lung, NOS	4829	Tumor	Metastatic	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0122-X1	Male	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	3661	C34.9 : Lung, NOS	3898	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0123-X1	Male	Black or African American	CIC-rearranged sarcoma	C76.0 : Head, face or neck, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	6719	C76.0 : Head, face or neck, NOS	6764	Tumor	Primary	CIC-rearranged sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation
+MSKPED-0124-X1	Male	White	Neuroblastoma, NOS	C74.9 : Adrenal gland, NOS	Neuroepitheliomatous neoplasms	794	C74.9 : Adrenal gland, NOS	871	Tumor	Primary	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0125-X1	Male	White	Ewing sarcoma	C38.4 : Pleura, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	15074	C38.4 : Pleura, NOS	15398	Tumor	Metastatic	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0126-X1	Female	Hispanic or Latino;White	Alveolar rhabdomyosarcoma	C76.4 : Upper limb, NOS	Myomatous neoplasms	5256	C76.4 : Upper limb, NOS	5672	Tumor	Metastatic	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0127-X1	Female	Unknown;White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	2176	C34.9 : Lung, NOS	8710	Tumor	Metastatic	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0127-X2	Female	Unknown;White	Ewing sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	2176	C34.9 : Lung, NOS	9200	Tumor	Metastatic	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0128-X1	Male	White	Neuroblastoma, NOS	C49.3 : Connective, subcutaneous and other soft tissues of thorax	Neuroepitheliomatous neoplasms	1302	C49.3 : Connective, subcutaneous and other soft tissues of thorax	1640	Tumor	Regional	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0129-X1	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	825	C69.9 : Eye, NOS	831	Tumor	Primary	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0130-X1	Male	Asian;Unknown	Olfactory neuroblastoma	C22.0 : Liver	Neuroepitheliomatous neoplasms	3799	C22.0 : Liver	4264	Tumor	Metastatic	Olfactory neuroblastoma	Neuroepitheliomatous neoplasms
+MSKPED-0131-X1	Female	White	Spindle cell sarcoma	C71.4 : Occipital lobe	Soft tissue tumors and sarcomas, NOS	600	C71.4 : Occipital lobe	770	Tumor	Metastatic	Spindle cell sarcoma	Soft tissue tumors and sarcomas, NOS
+MSKPED-0132-X1	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C41.9 : Bone, NOS	4022	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0132-X2	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C41.9 : Bone, NOS	4106	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0132-X3	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS;C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4022	C34.9 : Lung, NOS	4288	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0133-X1	Male	White	Desmoplastic small round cell tumor	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	Soft tissue tumors and sarcomas, NOS	4833	C49.4 : Connective, subcutaneous and other soft tissues of abdomen	5056	Tumor	Primary	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0134-X1	Male	Asian	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5251	C41.9 : Bone, NOS	5251	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0134-X2	Male	Asian	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5251	C41.9 : Bone, NOS	5346	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0135-X1	Female	White	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	3781	C34.9 : Lung, NOS	5646	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0136-X1	Female	White	Ewing sarcoma	C41.9 : Bone, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	11184	C41.9 : Bone, NOS	13455	Tumor	Metastatic	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0137-X1	Female	Black or African American	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	824	C69.9 : Eye, NOS	826	Tumor	Primary	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0138-X1	Female	White	Alveolar rhabdomyosarcoma	C76.2 : Abdomen, NOS	Myomatous neoplasms	6397	C76.2 : Abdomen, NOS	7475	Tumor	Regional	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0139-X1	Female	Unknown;White	Yolk sac tumor, NOS	C41.4 : Pelvic bones, sacrum, coccyx and associated joints	Germ cell neoplasms	687	C41.4 : Pelvic bones, sacrum, coccyx and associated joints	1853	Tumor	Regional	Yolk sac tumor, NOS	Germ cell neoplasms
+MSKPED-0140-X1	Female	Unknown	Alveolar rhabdomyosarcoma	C71.9 : Brain, NOS	Myomatous neoplasms	1865	C71.9 : Brain, NOS	2322	Tumor	Metastatic	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0141-X1	Male	White	Alveolar rhabdomyosarcoma	C42.1 : Bone marrow	Myomatous neoplasms	6705	C42.1 : Bone marrow	7917	Tumor	Metastatic	Alveolar rhabdomyosarcoma	Myomatous neoplasms
+MSKPED-0142-X1	Female	Unknown	Neuroblastoma, NOS	C76.2 : Abdomen, NOS	Neuroepitheliomatous neoplasms	1252	C76.2 : Abdomen, NOS	1840	Tumor	Regional	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0143-X1	Male	Asian	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	613	C69.9 : Eye, NOS	1021	Tumor	Primary	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0144-X1	Female	White	Malignant peripheral nerve sheath tumor, NOS	C76.5 : Lower limb, NOS	Nerve sheath tumors	7392	C76.5 : Lower limb, NOS	7392	Tumor	Primary	Malignant peripheral nerve sheath tumor, NOS	Nerve sheath tumors
+MSKPED-0145-X1	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	6396	C41.9 : Bone, NOS	6483	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0146-X1	Male	White	Neuroblastoma, NOS	C64.9 : Kidney, NOS	Neuroepitheliomatous neoplasms	448	C64.9 : Kidney, NOS	545	Tumor	Primary	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0147-X1	Male	Asian	Ewing sarcoma	C76.3 : Pelvis, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7183	C76.3 : Pelvis, NOS	7183	Tumor	Primary	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0148-X1	Male	White	Neuroblastoma, NOS	C41.1 : Mandible	Neuroepitheliomatous neoplasms	3277	C41.1 : Mandible	4997	Tumor	Metastatic	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0149-X1	Female	Hispanic or Latino;White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	3625	C41.9 : Bone, NOS	3710	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0150-X2	Male	Asian	Osteosarcoma, NOS	C80 : UNKNOWN PRIMARY SITE	Osseous and chondromatous neoplasms	6448	C80 : UNKNOWN PRIMARY SITE	7366	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0151-X1	Male	White	Embryonal rhabdomyosarcoma, NOS	C76.3 : Pelvis, NOS	Myomatous neoplasms	1857	C76.3 : Pelvis, NOS	2375	Tumor	Regional	Embryonal rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0152-X1	Male	Black or African American	Osteosarcoma, NOS	C34.9 : Lung, NOS	Osseous and chondromatous neoplasms	5906	C34.9 : Lung, NOS	6056	Tumor	Metastatic	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0153-X1	Male	Unknown;White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	5407	C41.9 : Bone, NOS	5407	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0155-X1	Male	Asian	Germinoma	C71.4 : Occipital lobe	Germ cell neoplasms;Germ cell tumors	6714	C71.4 : Occipital lobe	6794	Tumor	Metastatic	Germinoma	Germ cell neoplasms;Germ cell tumors
+MSKPED-0156-X1	Male	Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	838	C69.9 : Eye, NOS	1461	Tumor	Regional	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0157-X1	Female	White	Teratoma with malignant transformation	C76.2 : Abdomen, NOS	Not Reported	2771	C76.2 : Abdomen, NOS	3018	Tumor	Metastatic	Teratoma with malignant transformation	Not Reported
+MSKPED-0158-X1	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	306	C69.9 : Eye, NOS	318	Tumor	Primary	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0159-X1	Male	White	Burkitt lymphoma, NOS	C41.1 : Mandible	Hodgkin and non-Hodgkin lymphomas	4965	C41.1 : Mandible	7743	Tumor	Metastatic	Burkitt lymphoma, NOS	Hodgkin and non-Hodgkin lymphomas
+MSKPED-0160-X1	Female	Black or African American;Hispanic or Latino	CIC-rearranged sarcoma	C34.9 : Lung, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation	7976	C34.9 : Lung, NOS	8838	Tumor	Regional	CIC-rearranged sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Uncertain differentiation
+MSKPED-0161-X1	Male	Unknown	Neuroblastoma, NOS	C76.3 : Pelvis, NOS	Neuroepitheliomatous neoplasms	1063	C76.3 : Pelvis, NOS	2017	Tumor	Regional	Neuroblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0162-X1	Female	White	Rhabdomyosarcoma, NOS	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	Myomatous neoplasms	16351	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	16374	Tumor	Primary	Rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0163-X1	Male	White	Ewing sarcoma	C80 : UNKNOWN PRIMARY SITE	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	7541	C80 : UNKNOWN PRIMARY SITE	9218	Tumor	Metastatic	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0164-X1	Male	White	Diffuse midline glioma, H3 K27M-mutant	C71.9 : Brain, NOS	Gliomas	2503	C71.9 : Brain, NOS	3357	Tumor	Primary	Diffuse midline glioma, H3 K27M-mutant	Gliomas
+MSKPED-0165-X1	Male	American Indian or Alaska Native;Hispanic or Latino	Desmoplastic small round cell tumor	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	Soft tissue tumors and sarcomas, NOS	9407	C49.5 : Connective, subcutaneous and other soft tissues of pelvis	9620	Tumor	Metastatic	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0166-X1	Male	Unknown	Ewing sarcoma	C76.1 : Chest wall, NOS	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation	6161	C76.1 : Chest wall, NOS	6260	Tumor	Primary	Ewing sarcoma	CNS Sarcoma;Mesenchymal, non-meningothelial tumors;Miscellaneous bone tumors;Miscellaneous tumors;Uncertain differentiation
+MSKPED-0169-X1	Male	Asian	Desmoplastic small round cell tumor	C80 : UNKNOWN PRIMARY SITE	Soft tissue tumors and sarcomas, NOS	11587	C80 : UNKNOWN PRIMARY SITE	12049	Tumor	Primary	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0170-X1	Female	White	Embryonal rhabdomyosarcoma, NOS	C06.0 : Cheek mucosa	Myomatous neoplasms	2548	C06.0 : Cheek mucosa	2555	Tumor	Primary	Embryonal rhabdomyosarcoma, NOS	Myomatous neoplasms
+MSKPED-0171-X1	Male	Black or African American;Hispanic or Latino	Desmoplastic small round cell tumor	C38.0 : Heart	Soft tissue tumors and sarcomas, NOS	5481	C38.0 : Heart	5803	Tumor	Primary	Desmoplastic small round cell tumor	Soft tissue tumors and sarcomas, NOS
+MSKPED-0172-X1	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	778	C69.9 : Eye, NOS	809	Tumor	Primary	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0173-X1	Male	Unknown	Squamous cell carcinoma, large cell, nonkeratinizing, NOS	C76.1 : Chest wall, NOS	Squamous cell neoplasms	5818	C76.1 : Chest wall, NOS	5995	Tumor	Metastatic	Squamous cell carcinoma, large cell, nonkeratinizing, NOS	Squamous cell neoplasms
+MSKPED-0174-X1	Male	White	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	1227	C69.9 : Eye, NOS	1239	Tumor	Primary	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0175-X1	Female	Hispanic or Latino;Unknown	Retinoblastoma, NOS	C69.9 : Eye, NOS	Neuroepitheliomatous neoplasms	573	C69.9 : Eye, NOS	592	Tumor	Primary	Retinoblastoma, NOS	Neuroepitheliomatous neoplasms
+MSKPED-0176-X1	Male	White	Osteosarcoma, NOS	C41.9 : Bone, NOS	Osseous and chondromatous neoplasms	4459	C41.9 : Bone, NOS	4593	Tumor	Primary	Osteosarcoma, NOS	Osseous and chondromatous neoplasms
+MSKPED-0177-X1	Male	Unknown	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	1781	C64.9 : Kidney, NOS	1868	Tumor	Primary	Nephroblastoma, NOS	Complex mixed and stromal neoplasms
+MSKPED-0178-X1	Female	Unknown	Telangiectatic osteosarcoma	C40.0 : Long bones of upper limb, scapula and associated joints	Osseous and chondromatous neoplasms	6052	C40.0 : Long bones of upper limb, scapula and associated joints	6150	Tumor	Primary	Telangiectatic osteosarcoma	Osseous and chondromatous neoplasms
+MSKPED-0180-X1	Female	White	Nephroblastoma, NOS	C64.9 : Kidney, NOS	Complex mixed and stromal neoplasms	490	C64.9 : Kidney, NOS	540	Tumor	Primary	Nephroblastoma, NOS	Complex mixed and stromal neoplasms

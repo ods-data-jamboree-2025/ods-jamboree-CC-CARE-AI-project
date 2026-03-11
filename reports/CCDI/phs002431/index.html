@@ -1,0 +1,1161 @@
+
+        <html>
+        <head>
+        <title>Data Quality Report</title>
+
+        <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial;
+            margin:0;
+            display:flex;
+        }
+
+        .sidebar {
+            position:fixed;
+            width:250px;
+            height:100%;
+            overflow:auto;
+            background:#f5f5f5;
+            padding:20px;
+            border-right:1px solid #ccc;
+        }
+
+        .sidebar ul {
+            list-style:none;
+            padding-left:0;
+        }
+
+        .sidebar li {
+            margin-bottom:10px;
+        }
+
+        .sidebar a {
+            text-decoration:none;
+            color:#2c3e50;
+        }
+
+        .sidebar a.active {
+            font-weight:bold;
+            color:#e74c3c;
+        }
+
+        .main-content {
+            margin-left:300px;
+            padding:30px;
+        }
+
+        h2 {
+            cursor:pointer;
+            border-bottom:2px solid #ccc;
+        }
+
+        .content {
+            margin-bottom:20px;
+        }
+
+        table {
+            border-collapse:collapse;
+            width:100%;
+        }
+
+        table, th, td {
+            border:1px solid #ccc;
+        }
+
+        th, td {
+            padding:8px;
+        }
+
+        th {
+            background:#f5f5f5;
+        }
+
+        </style>
+
+        </head>
+
+        <body>
+
+        <div class='sidebar'><h2>Table of Contents</h2><ul><li><a href='#dataset_overview'>Dataset Overview</a></li><li><a href='#missing_data_analysis'>Missing Data Analysis</a></li><li><a href='#duplicate_rows'>Duplicate Rows</a></li><li><a href='#numeric_distributions'>Numeric Distributions</a></li><li><a href='#outlier_detection_%28iqr_method%29'>Outlier Detection (IQR Method)</a></li><li><a href='#feature_cardinality'>Feature Cardinality</a></li><li><a href='#label_distribution'>Label Distribution</a></li><li><a href='#categorical_feature_quality'>Categorical Feature Quality</a></li></ul></div>
+
+        <div class='main-content'><h1>Data Quality Report</h1><p><b>Dataset:</b> D:\CPTAC\cptac_dcc\data_jamboree\ccCAREai\data\processed\prepocessed\CCDI\phs002431_processed.tsv</p><p><b>Report Generated:</b> 2026-03-08 18:25:42</p><h2 id='dataset_overview' class='collapsible'>Dataset Overview</h2><div class='content'><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Metric</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Rows</td>
+      <td>1441</td>
+    </tr>
+    <tr>
+      <td>Columns</td>
+      <td>16</td>
+    </tr>
+  </tbody>
+</table><h3>Column Types</h3><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>dtype</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Sample ID</th>
+      <td>int64</td>
+    </tr>
+    <tr>
+      <th>Sex at Birth</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Race</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Diagnosis</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Diagnosis Anatomic Site</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Participant:Diagnosis Category</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Age at Diagnosis (days)</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Treatment Agent</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Treatment Type</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Age at Treatment Start (days)</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Last Known Survival Status</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Age at Last Known Survival Status (days)</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Sample Anatomic Site</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Age at Sample Collection (days)</th>
+      <td>int64</td>
+    </tr>
+    <tr>
+      <th>Sample Tumor Status</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Sample Tumor Classification</th>
+      <td>object</td>
+    </tr>
+  </tbody>
+</table></div><h2 id='missing_data_analysis' class='collapsible'>Missing Data Analysis</h2><div class='content'><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>missing_count</th>
+      <th>missing_percent</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Treatment Agent</th>
+      <td>896</td>
+      <td>62.179042</td>
+    </tr>
+    <tr>
+      <th>Treatment Type</th>
+      <td>673</td>
+      <td>46.703678</td>
+    </tr>
+    <tr>
+      <th>Age at Treatment Start (days)</th>
+      <td>673</td>
+      <td>46.703678</td>
+    </tr>
+    <tr>
+      <th>Last Known Survival Status</th>
+      <td>169</td>
+      <td>11.727967</td>
+    </tr>
+    <tr>
+      <th>Age at Last Known Survival Status (days)</th>
+      <td>169</td>
+      <td>11.727967</td>
+    </tr>
+    <tr>
+      <th>Sex at Birth</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Race</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Diagnosis</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Diagnosis Anatomic Site</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Participant:Diagnosis Category</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Age at Diagnosis (days)</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Sample Anatomic Site</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Age at Sample Collection (days)</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Sample Tumor Status</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Sample Tumor Classification</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+  </tbody>
+</table></div><h2 id='duplicate_rows' class='collapsible'>Duplicate Rows</h2><div class='content'><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>duplicate_rows</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table></div><h2 id='numeric_distributions' class='collapsible'>Numeric Distributions</h2><div class='content'><h3>Age at Sample Collection (days)</h3><img src='Age at Sample Collection (days)_distribution.png' width='500'></div><h2 id='outlier_detection_%28iqr_method%29' class='collapsible'>Outlier Detection (IQR Method)</h2><div class='content'><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>column</th>
+      <th>outlier_count</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Age at Sample Collection (days)</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table></div><h2 id='feature_cardinality' class='collapsible'>Feature Cardinality</h2><div class='content'><h3>Categorical Feature Cardinality</h3><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>column</th>
+      <th>unique_values</th>
+      <th>cardinality_ratio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Age at Diagnosis (days)</td>
+      <td>585</td>
+      <td>0.4060</td>
+    </tr>
+    <tr>
+      <td>Age at Last Known Survival Status (days)</td>
+      <td>535</td>
+      <td>0.3713</td>
+    </tr>
+    <tr>
+      <td>Treatment Agent</td>
+      <td>207</td>
+      <td>0.1437</td>
+    </tr>
+    <tr>
+      <td>Diagnosis</td>
+      <td>167</td>
+      <td>0.1159</td>
+    </tr>
+    <tr>
+      <td>Diagnosis Anatomic Site</td>
+      <td>141</td>
+      <td>0.0978</td>
+    </tr>
+    <tr>
+      <td>Treatment Type</td>
+      <td>67</td>
+      <td>0.0465</td>
+    </tr>
+    <tr>
+      <td>Participant:Diagnosis Category</td>
+      <td>62</td>
+      <td>0.0430</td>
+    </tr>
+    <tr>
+      <td>Sample Anatomic Site</td>
+      <td>46</td>
+      <td>0.0319</td>
+    </tr>
+    <tr>
+      <td>Race</td>
+      <td>8</td>
+      <td>0.0056</td>
+    </tr>
+    <tr>
+      <td>Last Known Survival Status</td>
+      <td>4</td>
+      <td>0.0028</td>
+    </tr>
+    <tr>
+      <td>Sample Tumor Classification</td>
+      <td>4</td>
+      <td>0.0028</td>
+    </tr>
+    <tr>
+      <td>Sex at Birth</td>
+      <td>2</td>
+      <td>0.0014</td>
+    </tr>
+    <tr>
+      <td>Sample Tumor Status</td>
+      <td>2</td>
+      <td>0.0014</td>
+    </tr>
+    <tr>
+      <td>Age at Treatment Start (days)</td>
+      <td>1</td>
+      <td>0.0007</td>
+    </tr>
+  </tbody>
+</table></div><h2 id='label_distribution' class='collapsible'>Label Distribution</h2><div class='content'><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>Sample Tumor Status</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Tumor</th>
+      <td>832</td>
+    </tr>
+    <tr>
+      <th>Normal</th>
+      <td>609</td>
+    </tr>
+  </tbody>
+</table><img src='label_distribution.png' width='500'></div><h2 id='categorical_feature_quality' class='collapsible'>Categorical Feature Quality</h2><div class='content'><h3>Sex at Birth</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 2</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Sex at Birth</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Male</th>
+      <td>770</td>
+      <td>53.44</td>
+    </tr>
+    <tr>
+      <th>Female</th>
+      <td>671</td>
+      <td>46.56</td>
+    </tr>
+  </tbody>
+</table><h3>Race</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 8</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Race</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>White</th>
+      <td>1132</td>
+      <td>78.56</td>
+    </tr>
+    <tr>
+      <th>Black or African American</th>
+      <td>140</td>
+      <td>9.72</td>
+    </tr>
+    <tr>
+      <th>Unknown</th>
+      <td>60</td>
+      <td>4.16</td>
+    </tr>
+    <tr>
+      <th>Asian</th>
+      <td>39</td>
+      <td>2.71</td>
+    </tr>
+    <tr>
+      <th>Hispanic or Latino;White</th>
+      <td>30</td>
+      <td>2.08</td>
+    </tr>
+    <tr>
+      <th>Hispanic or Latino</th>
+      <td>28</td>
+      <td>1.94</td>
+    </tr>
+    <tr>
+      <th>American Indian or Alaska Native;Hispanic or Latino</th>
+      <td>6</td>
+      <td>0.42</td>
+    </tr>
+    <tr>
+      <th>American Indian or Alaska Native</th>
+      <td>6</td>
+      <td>0.42</td>
+    </tr>
+  </tbody>
+</table><h3>Diagnosis</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 167</p><p style='color:red;'>⚠ High cardinality: 167 unique values</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Diagnosis</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Neuroblastoma, NOS</th>
+      <td>150</td>
+      <td>10.41</td>
+    </tr>
+    <tr>
+      <th>B lymphoblastic leukemia/lymphoma, NOS</th>
+      <td>103</td>
+      <td>7.15</td>
+    </tr>
+    <tr>
+      <th>Glioma, malignant</th>
+      <td>55</td>
+      <td>3.82</td>
+    </tr>
+    <tr>
+      <th>Acute myeloid leukemia, NOS</th>
+      <td>52</td>
+      <td>3.61</td>
+    </tr>
+    <tr>
+      <th>Precursor T-cell lymphoblastic leukemia</th>
+      <td>43</td>
+      <td>2.98</td>
+    </tr>
+    <tr>
+      <th>Osteosarcoma, NOS</th>
+      <td>42</td>
+      <td>2.91</td>
+    </tr>
+    <tr>
+      <th>Nephroblastoma, NOS</th>
+      <td>35</td>
+      <td>2.43</td>
+    </tr>
+    <tr>
+      <th>Ewing sarcoma</th>
+      <td>34</td>
+      <td>2.36</td>
+    </tr>
+    <tr>
+      <th>Diffuse midline glioma, H3 K27M-mutant</th>
+      <td>32</td>
+      <td>2.22</td>
+    </tr>
+    <tr>
+      <th>Ganglioneuroblastoma</th>
+      <td>32</td>
+      <td>2.22</td>
+    </tr>
+  </tbody>
+</table><h3>Diagnosis Anatomic Site</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 141</p><p style='color:red;'>⚠ High cardinality: 141 unique values</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Diagnosis Anatomic Site</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>C42.1 : Bone marrow</th>
+      <td>269</td>
+      <td>18.67</td>
+    </tr>
+    <tr>
+      <th>C80 : UNKNOWN PRIMARY SITE</th>
+      <td>255</td>
+      <td>17.70</td>
+    </tr>
+    <tr>
+      <th>C74.9 : Adrenal gland, NOS</th>
+      <td>52</td>
+      <td>3.61</td>
+    </tr>
+    <tr>
+      <th>C64.9 : Kidney, NOS</th>
+      <td>42</td>
+      <td>2.91</td>
+    </tr>
+    <tr>
+      <th>C48.0 : Retroperitoneum</th>
+      <td>36</td>
+      <td>2.50</td>
+    </tr>
+    <tr>
+      <th>C71.0 : Thalamus</th>
+      <td>33</td>
+      <td>2.29</td>
+    </tr>
+    <tr>
+      <th>C22.0 : Liver</th>
+      <td>24</td>
+      <td>1.67</td>
+    </tr>
+    <tr>
+      <th>C71.7 : Brain stem</th>
+      <td>22</td>
+      <td>1.53</td>
+    </tr>
+    <tr>
+      <th>C77.8 : Lymph nodes of multiple regions</th>
+      <td>22</td>
+      <td>1.53</td>
+    </tr>
+    <tr>
+      <th>C71.9 : Posterior cranial fossa</th>
+      <td>20</td>
+      <td>1.39</td>
+    </tr>
+  </tbody>
+</table><h3>Participant:Diagnosis Category</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 62</p><p style='color:red;'>⚠ High cardinality: 62 unique values</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Participant:Diagnosis Category</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Gliomas</th>
+      <td>214</td>
+      <td>14.85</td>
+    </tr>
+    <tr>
+      <th>Neuroepitheliomatous neoplasms</th>
+      <td>187</td>
+      <td>12.98</td>
+    </tr>
+    <tr>
+      <th>Lymphoid leukemias</th>
+      <td>180</td>
+      <td>12.49</td>
+    </tr>
+    <tr>
+      <th>Complex mixed and stromal neoplasms</th>
+      <td>82</td>
+      <td>5.69</td>
+    </tr>
+    <tr>
+      <th>Myeloid leukemias</th>
+      <td>80</td>
+      <td>5.55</td>
+    </tr>
+    <tr>
+      <th>Myomatous neoplasms</th>
+      <td>75</td>
+      <td>5.20</td>
+    </tr>
+    <tr>
+      <th>Fibromatous neoplasms</th>
+      <td>67</td>
+      <td>4.65</td>
+    </tr>
+    <tr>
+      <th>Hodgkin and non-Hodgkin lymphomas</th>
+      <td>63</td>
+      <td>4.37</td>
+    </tr>
+    <tr>
+      <th>Osseous and chondromatous neoplasms</th>
+      <td>59</td>
+      <td>4.09</td>
+    </tr>
+    <tr>
+      <th>Soft tissue tumors and sarcomas, NOS</th>
+      <td>53</td>
+      <td>3.68</td>
+    </tr>
+  </tbody>
+</table><h3>Age at Diagnosis (days)</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 585</p><p style='color:red;'>⚠ High cardinality: 585 unique values</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Age at Diagnosis (days)</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>13</td>
+      <td>0.90</td>
+    </tr>
+    <tr>
+      <th>698</th>
+      <td>8</td>
+      <td>0.56</td>
+    </tr>
+    <tr>
+      <th>1359;2029</th>
+      <td>7</td>
+      <td>0.49</td>
+    </tr>
+    <tr>
+      <th>5696</th>
+      <td>6</td>
+      <td>0.42</td>
+    </tr>
+    <tr>
+      <th>1605</th>
+      <td>6</td>
+      <td>0.42</td>
+    </tr>
+    <tr>
+      <th>6377</th>
+      <td>6</td>
+      <td>0.42</td>
+    </tr>
+    <tr>
+      <th>125</th>
+      <td>6</td>
+      <td>0.42</td>
+    </tr>
+    <tr>
+      <th>5197</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>1724</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>2295</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+  </tbody>
+</table><h3>Treatment Agent</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 896 (62.18%) | <b>Unique categories:</b> 207</p><p style='color:red;'>⚠ High missing rate: 62.18% | ⚠ High cardinality: 207 unique values</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Treatment Agent</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>NaN</th>
+      <td>896</td>
+      <td>62.18</td>
+    </tr>
+    <tr>
+      <th>Ifosfamide;Doxorubicin</th>
+      <td>11</td>
+      <td>0.76</td>
+    </tr>
+    <tr>
+      <th>Vinblastine;Methotrexate</th>
+      <td>8</td>
+      <td>0.56</td>
+    </tr>
+    <tr>
+      <th>Doxorubicin;Ifosfamide</th>
+      <td>7</td>
+      <td>0.49</td>
+    </tr>
+    <tr>
+      <th>Cyclophosphamide;Vincristine;Cisplatin</th>
+      <td>6</td>
+      <td>0.42</td>
+    </tr>
+    <tr>
+      <th>Cytarabine;Asparaginase;Other</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>Melphalan;Temozolomide;Carboplatin;Topotecan;Cyclophosphamide;Irinotecan;Etoposide;Busulfan</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>Doxorubicin;Methotrexate;Cisplatin;Ifosfamide;Etoposide</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>Methotrexate;Cytarabine;Asparaginase;Cyclophosphamide;Mercaptopurine;Vincristine</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>Etoposide;Temozolomide;Irinotecan;Cyclophosphamide;Doxorubicin;Topotecan;Vincristine;Cisplatin</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+  </tbody>
+</table><h3>Treatment Type</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 673 (46.70%) | <b>Unique categories:</b> 67</p><p style='color:red;'>⚠ High missing rate: 46.70% | ⚠ High cardinality: 67 unique values</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Treatment Type</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>NaN</th>
+      <td>673</td>
+      <td>46.70</td>
+    </tr>
+    <tr>
+      <th>Surgery</th>
+      <td>119</td>
+      <td>8.26</td>
+    </tr>
+    <tr>
+      <th>Chemotherapy</th>
+      <td>97</td>
+      <td>6.73</td>
+    </tr>
+    <tr>
+      <th>Chemotherapy;Surgery</th>
+      <td>80</td>
+      <td>5.55</td>
+    </tr>
+    <tr>
+      <th>Chemotherapy;Radiation Therapy;Surgery</th>
+      <td>60</td>
+      <td>4.16</td>
+    </tr>
+    <tr>
+      <th>Chemotherapy;Radiation Therapy</th>
+      <td>37</td>
+      <td>2.57</td>
+    </tr>
+    <tr>
+      <th>Chemotherapy;Surgery;Radiation Therapy</th>
+      <td>36</td>
+      <td>2.50</td>
+    </tr>
+    <tr>
+      <th>Surgery;Chemotherapy</th>
+      <td>21</td>
+      <td>1.46</td>
+    </tr>
+    <tr>
+      <th>Radiation Therapy</th>
+      <td>19</td>
+      <td>1.32</td>
+    </tr>
+    <tr>
+      <th>Radiation Therapy;Chemotherapy;Surgery</th>
+      <td>19</td>
+      <td>1.32</td>
+    </tr>
+  </tbody>
+</table><h3>Age at Treatment Start (days)</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 673 (46.70%) | <b>Unique categories:</b> 1</p><p style='color:red;'>⚠ High missing rate: 46.70%</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Age at Treatment Start (days)</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Not Reported</th>
+      <td>768</td>
+      <td>53.3</td>
+    </tr>
+    <tr>
+      <th>NaN</th>
+      <td>673</td>
+      <td>46.7</td>
+    </tr>
+  </tbody>
+</table><h3>Last Known Survival Status</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 169 (11.73%) | <b>Unique categories:</b> 4</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Last Known Survival Status</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Alive</th>
+      <td>883</td>
+      <td>61.28</td>
+    </tr>
+    <tr>
+      <th>Alive;Dead</th>
+      <td>351</td>
+      <td>24.36</td>
+    </tr>
+    <tr>
+      <th>NaN</th>
+      <td>169</td>
+      <td>11.73</td>
+    </tr>
+    <tr>
+      <th>Dead;Alive</th>
+      <td>22</td>
+      <td>1.53</td>
+    </tr>
+    <tr>
+      <th>Dead</th>
+      <td>16</td>
+      <td>1.11</td>
+    </tr>
+  </tbody>
+</table><h3>Age at Last Known Survival Status (days)</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 169 (11.73%) | <b>Unique categories:</b> 535</p><p style='color:red;'>⚠ High cardinality: 535 unique values</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Age at Last Known Survival Status (days)</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>NaN</th>
+      <td>169</td>
+      <td>11.73</td>
+    </tr>
+    <tr>
+      <th>1590;2187;2192;2169;1575;1511;1678;2173;1680;1628;1921;2047;2170;1641;2198;2031;2202;2180;1396;2181;2100;2049;1399;2194;2189;2195;2093;2183;1929;2176;1388;1935;2204;1889;1508;1976;1413;1998;1367;2001;1578;2243;1822;2008;2265;1591;2161;1939;2190;1621;2096;1796;2182;1577;1569;1745;2311;1505;2312;2196;1817;1879;2244;2203;1392;1938;2005;2034;2044;1586;2133;2048;2132;1816;1603;2040;2310;2061;1365;1979;1509;1487;1390;2299</th>
+      <td>7</td>
+      <td>0.49</td>
+    </tr>
+    <tr>
+      <th>2815;2832;2622;2529;2800;1720;2814;2295;2965;2986;3004;1975;2049;2835;1846;2007;2874;2939;2000;2776;2917;2188;2133;2008;1904;1741;2882;1727;2017;2694;2842;2856;3021;1978;2688;3026;2925;1944;2876;1635;2983;2521;2659;2888;2871;2105;1769;2772;1776;1954;2846;1863;2816;2812;2014;2727;2216;1832;2638;2836;2952;2811;1961;1926;2910;2828;2934;2870;2852;1883;1887;2783;1783;1755;2665;2796;1880;2567;2908;2918;3025;2793;1714;2838;2825;2769;2979;1706;2911;2027;3016;1993;3009;2784;1643;2799;2912;2763;2525;2853;2932;1678;2826;1840;1849;2601;2728;1642;2941;1762;1937;2258;2860;1888;2304;1713;2859;2084;1818;2437;2436;1968;1804;2770;2385;2786;2924;2658;2021;1680;2555;2988;2554;2069;1930;2875;1847;2001;1728;1638;1945;1734;2260;2976;2522;1834;2756;1748;2867;2948;1905;2471;1749;1927;1750;2759;2773;1797;2294;2849;2916;2302;2993;2990;2779;2765;1722;2339;1982;1681;2035;2342;1777;2878;1848;1833;2042;2524</th>
+      <td>6</td>
+      <td>0.42</td>
+    </tr>
+    <tr>
+      <th>962;1031;759;990;1550;1651;1148;1746;1775;941;1518;1494;1669;1547;927;1535;1088;766;1117;1025;1011;1032;1767;1200;1285;1263;1172;934;955;997;1652;1752;1233;983;1333;798;969;892;1708;1090;1245;1589;1116;857;1410;1096;1081;1616;1403;1039;1683;1502;850;773;1130;1635;948;1749;1748;1691;1645;1663;1053;748;920;808;1753;921;976;871;794;1705;913;710;780;899;1642;739;1648;1524;1634;1517;1788;1750;1613;878;1704;745;1046;1727;1228;728;1725;1018;802;885;996;829;957;1005;1662</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>8391;8177</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>631;582;724;232;624;407;561;393;243;473;730;681;438;680;460;596;288;414;742;242;386;737;725;687;358;574;337;238;379;529;568;260;733;274;349;709;310;428;330;323;677;268;543</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>2627;2712;3313;2453;4363;2662;3062;2522;3949;2656;2347;2802;3522;3678;4348;2515;2405;3662;3543;2543;2812;2481;3893;4117;2774;3634;2672;3104;3536;3746;3531;3970;3715;2334;2755;4324;3445;2889;2473;3252;2508;2761;2782;2392;2701;2859;4398;3390;3865;2921;3040;2873;2377;2490;2418;3362;2965;2644;4377;2529;3754;2509;2326;2703;2516;2785;2854;3438;2501;2630;2887;3432;3606;3131;2335;2633;4089;3822;3376;2550;2720;3755;3333;3775;3082;2868;3017;2647;4057;2300;3494;4239;2480;2445;3690;3622;3550;2319;4146;2438;2663;3341;2306;3578;3229;3466;2536;2815;3713;2882;3223;2634;2585;2896;2545;2943;4005;2746;2683;3138;2447;4349;2493;3172;2740;2798;3253;2479;2305;2670;2690;2430;2459;2396;2466;2549;3334;3803;2655;2503;2537;4264;3452;2354;3404;2524;2998;3930;3921;3054;2378;2635;4062;2312;3971;3371;2875;2454;2831;2691;3348;3327;2417;3272;3459;3837</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>7293;7206;7238;7231;7237;7283;7244;7171;7189;7304;7228;7318;7172;7132;7290;7300;7104;7143;7305;7306;7222;7285;7276;7167;7144;7201;7145;7192;7229</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>3748;3881;3017;3341;3759;3604;3720;3422;4042;3076;3602;2876;3321;3745;4022;4189;3715;3218;3213;3335;3313;3163;3797;3714;3804;3734;3666;3161;3240;3709;4065;3612;4126;3888;3288;3039;3293;4070;4072;3310;4176;4196;3793;4063;3366;3590;3751;4000;3014;3790;4119;2999;3079;4078;3391;3736;3603;3184;4184;3226;4066;4061;3638;3083;3048;3009;3020;3016;3841;3405;3425;3093;3119;3023;3203;4116;3275;3777;3011;3121;3688;3818;3433;3030;3735;3794;4001;4154;3498;2978;3993;3840;4165;3786;3738;4101;2974;3289;4093;3717;4091;3752;3167;3667;3211;3296;4162;3377;3506;3461;3142;3846;3021;3499;3755;3022;3776;3024;3128;3315;3230</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+    <tr>
+      <th>1140;1286;1399;1282;833;1247;680;650;1379;1163;836;1294;1334;756;1337;742;1362;1320;635;1314;942;1245;1356;642;1229;604;714;1300;1208;788;781;1225;1370;1342;1285;691;1212</th>
+      <td>5</td>
+      <td>0.35</td>
+    </tr>
+  </tbody>
+</table><h3>Sample Anatomic Site</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 46</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Sample Anatomic Site</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>C06.0 : Buccal mucosa</th>
+      <td>367</td>
+      <td>25.47</td>
+    </tr>
+    <tr>
+      <th>C42.0 : Blood</th>
+      <td>260</td>
+      <td>18.04</td>
+    </tr>
+    <tr>
+      <th>C71.9 : Brain, NOS</th>
+      <td>157</td>
+      <td>10.90</td>
+    </tr>
+    <tr>
+      <th>C42.1 : Bone marrow</th>
+      <td>119</td>
+      <td>8.26</td>
+    </tr>
+    <tr>
+      <th>C80 : UNKNOWN PRIMARY SITE</th>
+      <td>90</td>
+      <td>6.25</td>
+    </tr>
+    <tr>
+      <th>C34.9 : Lung, NOS</th>
+      <td>40</td>
+      <td>2.78</td>
+    </tr>
+    <tr>
+      <th>C06.9 : Mouth, NOS</th>
+      <td>39</td>
+      <td>2.71</td>
+    </tr>
+    <tr>
+      <th>C76.2 : Abdomen, NOS</th>
+      <td>35</td>
+      <td>2.43</td>
+    </tr>
+    <tr>
+      <th>C64.9 : Kidney, NOS</th>
+      <td>30</td>
+      <td>2.08</td>
+    </tr>
+    <tr>
+      <th>C77.9 : Lymph node, NOS</th>
+      <td>29</td>
+      <td>2.01</td>
+    </tr>
+  </tbody>
+</table><h3>Sample Tumor Status</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 2</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Sample Tumor Status</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Tumor</th>
+      <td>832</td>
+      <td>57.74</td>
+    </tr>
+    <tr>
+      <th>Normal</th>
+      <td>609</td>
+      <td>42.26</td>
+    </tr>
+  </tbody>
+</table><h3>Sample Tumor Classification</h3><p><b>Total rows:</b> 1441 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 4</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Sample Tumor Classification</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Not Applicable</th>
+      <td>609</td>
+      <td>42.26</td>
+    </tr>
+    <tr>
+      <th>Primary</th>
+      <td>464</td>
+      <td>32.20</td>
+    </tr>
+    <tr>
+      <th>Unknown</th>
+      <td>200</td>
+      <td>13.88</td>
+    </tr>
+    <tr>
+      <th>Metastatic</th>
+      <td>168</td>
+      <td>11.66</td>
+    </tr>
+  </tbody>
+</table></div></div>
+
+        <script>
+
+        const sections = document.querySelectorAll('.main-content h2');
+        const tocLinks = document.querySelectorAll('.sidebar a');
+
+        window.addEventListener('scroll', () => {
+
+            let scrollPos = window.scrollY + 10;
+
+            sections.forEach((section, index) => {
+
+                if(scrollPos >= section.offsetTop) {
+
+                    tocLinks.forEach(link =>
+                        link.classList.remove('active'));
+
+                    tocLinks[index].classList.add('active');
+
+                }
+
+            });
+
+        });
+
+        const collapsibles =
+            document.querySelectorAll('h2.collapsible');
+
+        collapsibles.forEach(h => {
+
+            h.addEventListener('click', () => {
+
+                const content = h.nextElementSibling;
+
+                if(content.style.display === "none") {
+                    content.style.display = "block";
+                }
+                else {
+                    content.style.display = "none";
+                }
+
+            });
+
+        });
+
+        </script>
+
+        </body>
+        </html>
+        

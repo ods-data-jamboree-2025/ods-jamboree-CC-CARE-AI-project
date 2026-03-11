@@ -1,0 +1,17 @@
+Data Type	Participants	Files	Size
+Alternative Splicing	780	765	1.39 GB
+Raw Gene Fusions	468	459	302.55 MB
+Gene Expression Quantifications	312	306	926.78 MB
+Genome Aligned Reads	701	692	7.21 TB
+Simple Nucleotide Variations	286	96	295.03 GB
+Variant Calling Metrics	1,646	1,070	4.51 MB
+HLA Genotyping	156	153	378 KB
+Familial Relationship Report	572	192	19.13 MB
+QC Metrics	156	153	312.45 KB
+-	1,066	861	5.59 GB
+gVCF	394	391	1.96 TB
+Gender QC Metrics	286	96	22.8 KB
+RNAseq Alignment Metrics	156	153	336.94 KB
+Relatedness QC Metrics	286	96	42.46 KB
+Het Call QC Metrics	286	96	45.47 KB
+Annotated Gene Fusion	156	153	379.14 KB

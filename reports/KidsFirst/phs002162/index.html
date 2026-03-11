@@ -1,0 +1,1458 @@
+
+        <html>
+        <head>
+        <title>Data Quality Report</title>
+
+        <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial;
+            margin:0;
+            display:flex;
+        }
+
+        .sidebar {
+            position:fixed;
+            width:250px;
+            height:100%;
+            overflow:auto;
+            background:#f5f5f5;
+            padding:20px;
+            border-right:1px solid #ccc;
+        }
+
+        .sidebar ul {
+            list-style:none;
+            padding-left:0;
+        }
+
+        .sidebar li {
+            margin-bottom:10px;
+        }
+
+        .sidebar a {
+            text-decoration:none;
+            color:#2c3e50;
+        }
+
+        .sidebar a.active {
+            font-weight:bold;
+            color:#e74c3c;
+        }
+
+        .main-content {
+            margin-left:300px;
+            padding:30px;
+        }
+
+        h2 {
+            cursor:pointer;
+            border-bottom:2px solid #ccc;
+        }
+
+        .content {
+            margin-bottom:20px;
+        }
+
+        table {
+            border-collapse:collapse;
+            width:100%;
+        }
+
+        table, th, td {
+            border:1px solid #ccc;
+        }
+
+        th, td {
+            padding:8px;
+        }
+
+        th {
+            background:#f5f5f5;
+        }
+
+        </style>
+
+        </head>
+
+        <body>
+
+        <div class='sidebar'><h2>Table of Contents</h2><ul><li><a href='#dataset_overview'>Dataset Overview</a></li><li><a href='#missing_data_analysis'>Missing Data Analysis</a></li><li><a href='#duplicate_rows'>Duplicate Rows</a></li><li><a href='#numeric_distributions'>Numeric Distributions</a></li><li><a href='#outlier_detection_%28iqr_method%29'>Outlier Detection (IQR Method)</a></li><li><a href='#feature_cardinality'>Feature Cardinality</a></li><li><a href='#label_distribution'>Label Distribution</a></li><li><a href='#categorical_feature_quality'>Categorical Feature Quality</a></li></ul></div>
+
+        <div class='main-content'><h1>Data Quality Report</h1><p><b>Dataset:</b> D:\CPTAC\cptac_dcc\data_jamboree\ccCAREai\data\processed\prepocessed\KidsFirst\phs002162_processed.tsv</p><p><b>Report Generated:</b> 2026-03-08 18:25:39</p><h2 id='dataset_overview' class='collapsible'>Dataset Overview</h2><div class='content'><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Metric</th>
+      <th>Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Rows</td>
+      <td>1549</td>
+    </tr>
+    <tr>
+      <td>Columns</td>
+      <td>29</td>
+    </tr>
+  </tbody>
+</table><h3>Column Types</h3><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>dtype</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Sample ID</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Proband</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Study Name</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Study Code</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Family Composition</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Sex</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Race</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Ethnicity</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Phenotype (HPO)</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Phenotype (Source Text)</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Interpretation</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Diagnosis (MONDO)</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Diagnosis (Source Text)</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Tumor Location (Source Text)</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Family Role</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>External Participant ID.1</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Collection Sample Type</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Sample Type</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Parent Sample Type</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Study Code.1</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Sample Availability</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Method of Sample Procurement</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Tumor Status</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Paired Normal Sample</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Anatomical Site (Source Text)</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Consent Type</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>dbGaP Consent Code</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Experimental Strategy</th>
+      <td>object</td>
+    </tr>
+    <tr>
+      <th>Study Nmae</th>
+      <td>object</td>
+    </tr>
+  </tbody>
+</table></div><h2 id='missing_data_analysis' class='collapsible'>Missing Data Analysis</h2><div class='content'><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>missing_count</th>
+      <th>missing_percent</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Diagnosis (MONDO)</th>
+      <td>1021</td>
+      <td>65.913493</td>
+    </tr>
+    <tr>
+      <th>Tumor Location (Source Text)</th>
+      <td>1019</td>
+      <td>65.784377</td>
+    </tr>
+    <tr>
+      <th>Diagnosis (Source Text)</th>
+      <td>1019</td>
+      <td>65.784377</td>
+    </tr>
+    <tr>
+      <th>Phenotype (HPO)</th>
+      <td>1014</td>
+      <td>65.461588</td>
+    </tr>
+    <tr>
+      <th>Phenotype (Source Text)</th>
+      <td>1014</td>
+      <td>65.461588</td>
+    </tr>
+    <tr>
+      <th>Family Role</th>
+      <td>27</td>
+      <td>1.743060</td>
+    </tr>
+    <tr>
+      <th>Family Composition</th>
+      <td>23</td>
+      <td>1.484829</td>
+    </tr>
+    <tr>
+      <th>Ethnicity</th>
+      <td>18</td>
+      <td>1.162040</td>
+    </tr>
+    <tr>
+      <th>Proband</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Method of Sample Procurement</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Tumor Status</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Paired Normal Sample</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Anatomical Site (Source Text)</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Study Code.1</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Consent Type</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>dbGaP Consent Code</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Experimental Strategy</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Sample Availability</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>External Participant ID.1</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Parent Sample Type</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Sample Type</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Collection Sample Type</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Study Name</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Interpretation</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Race</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Sex</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Study Code</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+    <tr>
+      <th>Study Nmae</th>
+      <td>0</td>
+      <td>0.000000</td>
+    </tr>
+  </tbody>
+</table></div><h2 id='duplicate_rows' class='collapsible'>Duplicate Rows</h2><div class='content'><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>duplicate_rows</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table></div><h2 id='numeric_distributions' class='collapsible'>Numeric Distributions</h2><div class='content'><p>No numeric columns detected.</p></div><h2 id='outlier_detection_%28iqr_method%29' class='collapsible'>Outlier Detection (IQR Method)</h2><div class='content'><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table></div><h2 id='feature_cardinality' class='collapsible'>Feature Cardinality</h2><div class='content'><h3>Categorical Feature Cardinality</h3><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>column</th>
+      <th>unique_values</th>
+      <th>cardinality_ratio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>External Participant ID.1</td>
+      <td>1543</td>
+      <td>0.9961</td>
+    </tr>
+    <tr>
+      <td>Phenotype (Source Text)</td>
+      <td>34</td>
+      <td>0.0219</td>
+    </tr>
+    <tr>
+      <td>Phenotype (HPO)</td>
+      <td>31</td>
+      <td>0.0200</td>
+    </tr>
+    <tr>
+      <td>Race</td>
+      <td>7</td>
+      <td>0.0045</td>
+    </tr>
+    <tr>
+      <td>Family Composition</td>
+      <td>4</td>
+      <td>0.0026</td>
+    </tr>
+    <tr>
+      <td>Ethnicity</td>
+      <td>4</td>
+      <td>0.0026</td>
+    </tr>
+    <tr>
+      <td>Diagnosis (Source Text)</td>
+      <td>4</td>
+      <td>0.0026</td>
+    </tr>
+    <tr>
+      <td>Diagnosis (MONDO)</td>
+      <td>3</td>
+      <td>0.0019</td>
+    </tr>
+    <tr>
+      <td>Method of Sample Procurement</td>
+      <td>3</td>
+      <td>0.0019</td>
+    </tr>
+    <tr>
+      <td>Family Role</td>
+      <td>3</td>
+      <td>0.0019</td>
+    </tr>
+    <tr>
+      <td>Proband</td>
+      <td>2</td>
+      <td>0.0013</td>
+    </tr>
+    <tr>
+      <td>Interpretation</td>
+      <td>2</td>
+      <td>0.0013</td>
+    </tr>
+    <tr>
+      <td>Sex</td>
+      <td>2</td>
+      <td>0.0013</td>
+    </tr>
+    <tr>
+      <td>Study Code</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Experimental Strategy</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>dbGaP Consent Code</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Consent Type</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Anatomical Site (Source Text)</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Paired Normal Sample</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Tumor Status</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Sample Availability</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Tumor Location (Source Text)</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Study Code.1</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Parent Sample Type</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Sample Type</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Collection Sample Type</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Study Name</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+    <tr>
+      <td>Study Nmae</td>
+      <td>1</td>
+      <td>0.0006</td>
+    </tr>
+  </tbody>
+</table></div><h2 id='label_distribution' class='collapsible'>Label Distribution</h2><div class='content'><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+    </tr>
+    <tr>
+      <th>Tumor Status</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Normal</th>
+      <td>1549</td>
+    </tr>
+  </tbody>
+</table><img src='label_distribution.png' width='500'></div><h2 id='categorical_feature_quality' class='collapsible'>Categorical Feature Quality</h2><div class='content'><h3>Proband</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 2</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Proband</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>No</th>
+      <td>1037</td>
+      <td>66.95</td>
+    </tr>
+    <tr>
+      <th>Yes</th>
+      <td>512</td>
+      <td>33.05</td>
+    </tr>
+  </tbody>
+</table><h3>Study Name</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Study Name</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Kids First: Genetics of Structural Defects of the Kidney and Urinary Tract</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Study Code</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Study Code</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>KF-KUT</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Family Composition</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 23 (1.48%) | <b>Unique categories:</b> 4</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Family Composition</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>trio</th>
+      <td>1512</td>
+      <td>97.61</td>
+    </tr>
+    <tr>
+      <th>NaN</th>
+      <td>23</td>
+      <td>1.48</td>
+    </tr>
+    <tr>
+      <th>trio+</th>
+      <td>6</td>
+      <td>0.39</td>
+    </tr>
+    <tr>
+      <th>duo</th>
+      <td>4</td>
+      <td>0.26</td>
+    </tr>
+    <tr>
+      <th>proband-only</th>
+      <td>4</td>
+      <td>0.26</td>
+    </tr>
+  </tbody>
+</table><h3>Sex</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 2</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Sex</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>male</th>
+      <td>837</td>
+      <td>54.03</td>
+    </tr>
+    <tr>
+      <th>female</th>
+      <td>712</td>
+      <td>45.97</td>
+    </tr>
+  </tbody>
+</table><h3>Race</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 7</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Race</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>White</th>
+      <td>1447</td>
+      <td>93.42</td>
+    </tr>
+    <tr>
+      <th>unknown</th>
+      <td>46</td>
+      <td>2.97</td>
+    </tr>
+    <tr>
+      <th>Black or African American</th>
+      <td>21</td>
+      <td>1.36</td>
+    </tr>
+    <tr>
+      <th>Asian</th>
+      <td>18</td>
+      <td>1.16</td>
+    </tr>
+    <tr>
+      <th>other</th>
+      <td>14</td>
+      <td>0.90</td>
+    </tr>
+    <tr>
+      <th>More Than One Race</th>
+      <td>2</td>
+      <td>0.13</td>
+    </tr>
+    <tr>
+      <th>not available</th>
+      <td>1</td>
+      <td>0.06</td>
+    </tr>
+  </tbody>
+</table><h3>Ethnicity</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 18 (1.16%) | <b>Unique categories:</b> 4</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Ethnicity</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Not Hispanic or Latino</th>
+      <td>1466</td>
+      <td>94.64</td>
+    </tr>
+    <tr>
+      <th>Hispanic or Latino</th>
+      <td>38</td>
+      <td>2.45</td>
+    </tr>
+    <tr>
+      <th>unknown</th>
+      <td>26</td>
+      <td>1.68</td>
+    </tr>
+    <tr>
+      <th>NaN</th>
+      <td>18</td>
+      <td>1.16</td>
+    </tr>
+    <tr>
+      <th>not available</th>
+      <td>1</td>
+      <td>0.06</td>
+    </tr>
+  </tbody>
+</table><h3>Phenotype (HPO)</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 1014 (65.46%) | <b>Unique categories:</b> 31</p><p style='color:red;'>⚠ High missing rate: 65.46%</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Phenotype (HPO)</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>NaN</th>
+      <td>1014</td>
+      <td>65.46</td>
+    </tr>
+    <tr>
+      <th>Abnormality of the urinary system (HP:0000079)</th>
+      <td>264</td>
+      <td>17.04</td>
+    </tr>
+    <tr>
+      <th>Abnormality of the kidney (HP:0000077)</th>
+      <td>142</td>
+      <td>9.17</td>
+    </tr>
+    <tr>
+      <th>Vesicoureteral reflux (HP:0000076)</th>
+      <td>30</td>
+      <td>1.94</td>
+    </tr>
+    <tr>
+      <th>Unilateral renal agenesis (HP:0000122)</th>
+      <td>21</td>
+      <td>1.36</td>
+    </tr>
+    <tr>
+      <th>Multicystic kidney dysplasia (HP:0000003)</th>
+      <td>12</td>
+      <td>0.77</td>
+    </tr>
+    <tr>
+      <th>Hydronephrosis (HP:0000126)</th>
+      <td>8</td>
+      <td>0.52</td>
+    </tr>
+    <tr>
+      <th>Renal hypoplasia (HP:0000089)</th>
+      <td>7</td>
+      <td>0.45</td>
+    </tr>
+    <tr>
+      <th>Ureteropelvic junction obstruction (HP:0000074)</th>
+      <td>6</td>
+      <td>0.39</td>
+    </tr>
+    <tr>
+      <th>Renal agenesis (HP:0000104)</th>
+      <td>6</td>
+      <td>0.39</td>
+    </tr>
+  </tbody>
+</table><h3>Phenotype (Source Text)</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 1014 (65.46%) | <b>Unique categories:</b> 34</p><p style='color:red;'>⚠ High missing rate: 65.46%</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Phenotype (Source Text)</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>NaN</th>
+      <td>1014</td>
+      <td>65.46</td>
+    </tr>
+    <tr>
+      <th>Congenital Anomalies of the Kidney and Urinary Tract</th>
+      <td>406</td>
+      <td>26.21</td>
+    </tr>
+    <tr>
+      <th>Vesicoureteral Reflux (VUR)</th>
+      <td>22</td>
+      <td>1.42</td>
+    </tr>
+    <tr>
+      <th>Renal agenesis, unilateral</th>
+      <td>21</td>
+      <td>1.36</td>
+    </tr>
+    <tr>
+      <th>Multicycstic dysplastic kidney (MCDK)</th>
+      <td>12</td>
+      <td>0.77</td>
+    </tr>
+    <tr>
+      <th>Hydronephrosis Congenital</th>
+      <td>8</td>
+      <td>0.52</td>
+    </tr>
+    <tr>
+      <th>Vesicoureteral Reflux (VUR), congenital</th>
+      <td>7</td>
+      <td>0.45</td>
+    </tr>
+    <tr>
+      <th>Horseshoe Kidney</th>
+      <td>6</td>
+      <td>0.39</td>
+    </tr>
+    <tr>
+      <th>Duplication of ureter (DCS)</th>
+      <td>6</td>
+      <td>0.39</td>
+    </tr>
+    <tr>
+      <th>Renal agenesis</th>
+      <td>6</td>
+      <td>0.39</td>
+    </tr>
+  </tbody>
+</table><h3>Interpretation</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 2</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Interpretation</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Not Observed</th>
+      <td>1014</td>
+      <td>65.46</td>
+    </tr>
+    <tr>
+      <th>Observed</th>
+      <td>535</td>
+      <td>34.54</td>
+    </tr>
+  </tbody>
+</table><h3>Diagnosis (MONDO)</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 1021 (65.91%) | <b>Unique categories:</b> 3</p><p style='color:red;'>⚠ High missing rate: 65.91%</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Diagnosis (MONDO)</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>NaN</th>
+      <td>1021</td>
+      <td>65.91</td>
+    </tr>
+    <tr>
+      <th>congenital anomaly of kidney and urinary tract (MONDO:0019719)</th>
+      <td>526</td>
+      <td>33.96</td>
+    </tr>
+    <tr>
+      <th>autosomal dominant polycystic kidney disease (MONDO:0004691)</th>
+      <td>1</td>
+      <td>0.06</td>
+    </tr>
+    <tr>
+      <th>nephrolithiasis (MONDO:0008171)</th>
+      <td>1</td>
+      <td>0.06</td>
+    </tr>
+  </tbody>
+</table><h3>Diagnosis (Source Text)</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 1019 (65.78%) | <b>Unique categories:</b> 4</p><p style='color:red;'>⚠ High missing rate: 65.78%</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Diagnosis (Source Text)</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>NaN</th>
+      <td>1019</td>
+      <td>65.78</td>
+    </tr>
+    <tr>
+      <th>Congenital Anomalies of the Kidney and Urinary Tract</th>
+      <td>526</td>
+      <td>33.96</td>
+    </tr>
+    <tr>
+      <th>Duplication of ureter (DCS)</th>
+      <td>2</td>
+      <td>0.13</td>
+    </tr>
+    <tr>
+      <th>Autosomal Dominant Polycystic Kidney Disease(ADPKD)</th>
+      <td>1</td>
+      <td>0.06</td>
+    </tr>
+    <tr>
+      <th>Kidney Stones/Nephrolithiasis</th>
+      <td>1</td>
+      <td>0.06</td>
+    </tr>
+  </tbody>
+</table><h3>Tumor Location (Source Text)</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 1019 (65.78%) | <b>Unique categories:</b> 1</p><p style='color:red;'>⚠ High missing rate: 65.78%</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Tumor Location (Source Text)</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>NaN</th>
+      <td>1019</td>
+      <td>65.78</td>
+    </tr>
+    <tr>
+      <th>Not Reported</th>
+      <td>530</td>
+      <td>34.22</td>
+    </tr>
+  </tbody>
+</table><h3>Family Role</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 27 (1.74%) | <b>Unique categories:</b> 3</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Family Role</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>proband</th>
+      <td>508</td>
+      <td>32.80</td>
+    </tr>
+    <tr>
+      <th>mother</th>
+      <td>508</td>
+      <td>32.80</td>
+    </tr>
+    <tr>
+      <th>father</th>
+      <td>506</td>
+      <td>32.67</td>
+    </tr>
+    <tr>
+      <th>NaN</th>
+      <td>27</td>
+      <td>1.74</td>
+    </tr>
+  </tbody>
+</table><h3>External Participant ID.1</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1543</p><p style='color:red;'>⚠ High cardinality: 1543 unique values</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>External Participant ID.1</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>GHARCAKUTX20uuUROGE016xx2</th>
+      <td>2</td>
+      <td>0.13</td>
+    </tr>
+    <tr>
+      <th>GHARCAKUTX20uuUROGE016xx3</th>
+      <td>2</td>
+      <td>0.13</td>
+    </tr>
+    <tr>
+      <th>GHARCAKUTX20uuM10054</th>
+      <td>2</td>
+      <td>0.13</td>
+    </tr>
+    <tr>
+      <th>GHARCAKUTX20uuUROGE016xx1</th>
+      <td>2</td>
+      <td>0.13</td>
+    </tr>
+    <tr>
+      <th>GHARCAKUTX20uuM1005xx2</th>
+      <td>2</td>
+      <td>0.13</td>
+    </tr>
+    <tr>
+      <th>GHARCAKUTX20uuM10053</th>
+      <td>2</td>
+      <td>0.13</td>
+    </tr>
+    <tr>
+      <th>GHARCAKUTX20uuUROBA002xx1</th>
+      <td>1</td>
+      <td>0.06</td>
+    </tr>
+    <tr>
+      <th>GHARCAKUTX20uuUROGE144xx2</th>
+      <td>1</td>
+      <td>0.06</td>
+    </tr>
+    <tr>
+      <th>GHARCAKUTX20uuUROBS0186xx2</th>
+      <td>1</td>
+      <td>0.06</td>
+    </tr>
+    <tr>
+      <th>GHARCAKUTX20uuUROGE835xx1</th>
+      <td>1</td>
+      <td>0.06</td>
+    </tr>
+  </tbody>
+</table><h3>Collection Sample Type</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Collection Sample Type</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Peripheral Whole Blood</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Sample Type</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Sample Type</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>DNA</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Parent Sample Type</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Parent Sample Type</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Peripheral Whole Blood</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Study Code.1</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Study Code.1</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>KF-KUT</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Sample Availability</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Sample Availability</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>unavailable</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Method of Sample Procurement</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 3</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Method of Sample Procurement</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Blood Draw</th>
+      <td>1397</td>
+      <td>90.19</td>
+    </tr>
+    <tr>
+      <th>Not Reported</th>
+      <td>132</td>
+      <td>8.52</td>
+    </tr>
+    <tr>
+      <th>Other</th>
+      <td>20</td>
+      <td>1.29</td>
+    </tr>
+  </tbody>
+</table><h3>Tumor Status</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Tumor Status</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Normal</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Paired Normal Sample</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Paired Normal Sample</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>No</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Anatomical Site (Source Text)</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Anatomical Site (Source Text)</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Not Reported</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Consent Type</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Consent Type</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>GRU</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>dbGaP Consent Code</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>dbGaP Consent Code</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>phs002162.c1</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Experimental Strategy</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Experimental Strategy</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>WGS</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table><h3>Study Nmae</h3><p><b>Total rows:</b> 1549 | <b>Missing:</b> 0 (0.00%) | <b>Unique categories:</b> 1</p><h4>Top Categories</h4><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>count</th>
+      <th>percent</th>
+    </tr>
+    <tr>
+      <th>Study Nmae</th>
+      <th></th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Kids First: Genetics of Structural Defects of the Kidney and Urinary Tract</th>
+      <td>1549</td>
+      <td>100.0</td>
+    </tr>
+  </tbody>
+</table></div></div>
+
+        <script>
+
+        const sections = document.querySelectorAll('.main-content h2');
+        const tocLinks = document.querySelectorAll('.sidebar a');
+
+        window.addEventListener('scroll', () => {
+
+            let scrollPos = window.scrollY + 10;
+
+            sections.forEach((section, index) => {
+
+                if(scrollPos >= section.offsetTop) {
+
+                    tocLinks.forEach(link =>
+                        link.classList.remove('active'));
+
+                    tocLinks[index].classList.add('active');
+
+                }
+
+            });
+
+        });
+
+        const collapsibles =
+            document.querySelectorAll('h2.collapsible');
+
+        collapsibles.forEach(h => {
+
+            h.addEventListener('click', () => {
+
+                const content = h.nextElementSibling;
+
+                if(content.style.display === "none") {
+                    content.style.display = "block";
+                }
+                else {
+                    content.style.display = "none";
+                }
+
+            });
+
+        });
+
+        </script>
+
+        </body>
+        </html>
+        
